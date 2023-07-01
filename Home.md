@@ -25,8 +25,21 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 
 ## 30/05/2023
 - Se crea esta Wiki.
-- Se tiene la primer interaccion con el cliente (Limbert es el tecnico de soporte)
-- 
+- Se tiene la primer interaccion con el cliente [Libert](https://github.com/DHM-DISTRIBUIDORA/.github/wiki/Libert)
+- El cliente nos Da los permisos para el anydesk y windows.
+- Detectamos que su servidor de base de datos es SQLServer 10.50.4000
+- Este server contiene 8 Bases de datos.
+-- BDCONF
+-- DHM 2022
+-- DHM 2023
+-- DHM 2023 Junio
+-- DHM FISCAL 2
+-- DHM FISCAL 2023
+-- EJEMPLO
+-- ZAELI
+
+
+
 
 
 Se ini
