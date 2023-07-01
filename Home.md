@@ -6,7 +6,6 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 
 - [Server](server)
 - [Base de datos](BaseDeDatos)
-- [Time Line](Time_Line)
 
 
 ## 27/05/2023
@@ -34,5 +33,6 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 - El cliente nos Da los permisos para el anydesk y windows.
 - Detectamos que su servidor de base de datos es SQLServer 10.50.4000
 - Este server contiene 8 Bases de datos: "BDCONF", "DHM 2022", "DHM 2023", "DHM 2023 Junio", "DHM FISCAL 2", "DHM FISCAL 2023", "EJEMPLO", "ZAELI".
--
+- En los archivos php expuestos en el server para la anterior aplicacion se utilizaba la base de datos "DHM 2023" utilizaremos la misma.
+- Se crea instala docker al server para ejecutar un servicio jar que consuma una funcion de la base de datos.
 
