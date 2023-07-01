@@ -1,3 +1,3 @@
 # Menu
 
-- Server
+- [Server](/server)
