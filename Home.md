@@ -6,10 +6,7 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 
 ## 27/05/2023
 
-file:///home/ruddy/Downloads/Contrato%20Responsabilidades%20para%20DIB%20(1).pdf
-
-
-- Se firma el contrato el dia 27/05/2023.
+- Se firma el [Contrato](https://github.com/DHM-DISTRIBUIDORA/.github/files/11924558/Contrato.Responsabilidades.para.DIB.1.pdf) el dia 27/05/2023.
 - En el contrato dice que se inicia el 26/05/2023.
 - Se comprometen en pagar el 28/05/2023.
 
