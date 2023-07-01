@@ -25,6 +25,7 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 
 ## 30/05/2023
 - Se crea esta Wiki.
+- Se tiene la primer interaccion con el cliente (Limbert es el tecnico de soporte)
 - 
 
 
