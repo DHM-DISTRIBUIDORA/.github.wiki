@@ -9,7 +9,7 @@
 ## 28/05/2023
 
 - Se efectua el primer pago.
-- Se crea la Organizacion de DHM-DISTRIBUIDORA en github.
+- Se crea la Organizacion de ![DHM-DISTRIBUIDORA](https://github.com/DHM-DISTRIBUIDORA) en github.
 - Se crea el [Figma](https://www.figma.com/file/aG0RnrwDoTxHA6pcBHEKj4/Proyecto-DIB---Zaeli?type=design&node-id=0-1&mode=design&t=YfZZguhVXOF1JUMG-0) para iniciar el diseño.
 
 ## 29/05/2023
