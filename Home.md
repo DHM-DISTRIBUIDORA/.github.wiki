@@ -4,6 +4,11 @@
 
 En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DISTRIBUIDORA.
 
+- [Server](server)
+- [Base de datos](BaseDeDatos)
+- [Time Line](Time_Line)
+
+
 ## 27/05/2023
 
 - Se firma el [Contrato](https://github.com/DHM-DISTRIBUIDORA/.github/files/11924558/Contrato.Responsabilidades.para.DIB.1.pdf) el dia 27/05/2023.
@@ -31,12 +36,3 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 - Este server contiene 8 Bases de datos: "BDCONF", "DHM 2022", "DHM 2023", "DHM 2023 Junio", "DHM FISCAL 2", "DHM FISCAL 2023", "EJEMPLO", "ZAELI".
 -
 
-
-
-
-
-Se ini
-
-- [Server](server)
-- [Base de datos](BaseDeDatos)
-- [Time Line](Time_Line)
