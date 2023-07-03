@@ -9,26 +9,26 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 - [Ver nuestra web](http://181.188.139.50:9090/DHM/)
 
 
-## 27/05/2023
+## 27/06/2023
 
-- Se firma el [Contrato](https://github.com/DHM-DISTRIBUIDORA/.github/files/11924558/Contrato.Responsabilidades.para.DIB.1.pdf) el dia 27/05/2023.
-- En el contrato dice que se inicia el 26/05/2023.
-- Se comprometen en pagar el 28/05/2023.
+- Se firma el [Contrato](https://github.com/DHM-DISTRIBUIDORA/.github/files/11924558/Contrato.Responsabilidades.para.DIB.1.pdf) el dia 27/06/2023.
+- En el contrato dice que se inicia el 26/06/2023.
+- Se comprometen en pagar el 28/06/2023.
 
-## 28/05/2023
+## 28/06/2023
 
 - Se efectua el primer pago.
 - Se crea la Organizacion de [DHM-DISTRIBUIDORA](https://github.com/DHM-DISTRIBUIDORA) en github.
 - Se crea el [Figma](https://www.figma.com/file/aG0RnrwDoTxHA6pcBHEKj4/Proyecto-DIB---Zaeli?type=design&node-id=0-1&mode=design&t=YfZZguhVXOF1JUMG-0) para iniciar el diseño.
 
-## 29/05/2023
+## 29/06/2023
 
 - Se crea server backend Java.
 - Se crea la base de datos Postgres.
 - Se crea la App ios y android y las tiendas.
 
 
-## 30/05/2023
+## 30/06/2023
 - Se crea esta Wiki.
 - Se tiene la primer interaccion con el cliente [Limbert](https://github.com/DHM-DISTRIBUIDORA/.github/wiki/Libert)
 - El cliente nos Da los permisos para el anydesk y windows.
@@ -36,6 +36,8 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 - Este server contiene 8 Bases de datos: "BDCONF", "DHM 2022", "DHM 2023", "DHM 2023 Junio", "DHM FISCAL 2", "DHM FISCAL 2023", "EJEMPLO", "ZAELI".
 - En los archivos php expuestos en el server para la anterior aplicacion se utilizaba la base de datos "DHM 2023" utilizaremos la misma.
 - Se instala docker al server para ejecutar un servicio jar que consuma una funcion de la base de datos.
-- Se VsCode para editar los archivos mas facilmente.
+- Se instala VsCode para editar los archivos mas facilmente.
 - Se crea un html para que los archivos .php no esten a simple vista [Web](http://181.188.139.50:9090/DHM/)
 
+## 03/07/2023
+- Al iniciar el dia despues de configurar el servidor ocurrio ubn errir
