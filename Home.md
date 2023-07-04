@@ -9,24 +9,10 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 - [Ver nuestra web](http://181.188.139.50:9090/DHM/)
 
 
-## 27/06/2023
 
-- Se firma el [Contrato](https://github.com/DHM-DISTRIBUIDORA/.github/files/11924558/Contrato.Responsabilidades.para.DIB.1.pdf) el dia 27/06/2023.
-- En el contrato dice que se inicia el 26/06/2023.
-- Se comprometen en pagar el 28/06/2023.
-
-## 28/06/2023
-
-- Se efectua el primer pago.
-- Se crea la Organizacion de [DHM-DISTRIBUIDORA](https://github.com/DHM-DISTRIBUIDORA) en github.
-- Se crea el [Figma](https://www.figma.com/file/aG0RnrwDoTxHA6pcBHEKj4/Proyecto-DIB---Zaeli?type=design&node-id=0-1&mode=design&t=YfZZguhVXOF1JUMG-0) para iniciar el diseño.
-
-## 29/06/2023
-
-- Se crea server backend Java.
-- Se crea la base de datos Postgres.
-- Se crea la App ios y android y las tiendas.
-
+## 03/07/2023
+- Al iniciar el dia despues de configurar el servidor el fin de semana, por haber instalado [VSCode](https://code.visualstudio.com/) se puso como predeterminado y no podian abrir los .sql no habria con [SQL-server](https://www.microsoft.com/en-us/sql-server).
+- Se armo una reunion al medio dia para coordinar formas de trabajo, pero quedamos en que [Servisofts](https://servisofts.com/) va a armar su entorno de pruebas, realizamos el desarrollo del robot y se lo instala en produccion con un supervisor.
 
 ## 30/06/2023
 - Se crea esta Wiki.
@@ -39,7 +25,20 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 - Se instala VsCode para editar los archivos mas facilmente.
 - Se crea un html para que los archivos .php no esten a simple vista [Web](http://181.188.139.50:9090/DHM/)
 
-## 03/07/2023
-- Al iniciar el dia despues de configurar el servidor el fin de semana, por haber instalado [VSCode](https://code.visualstudio.com/) se puso como predeterminado y no podian abrir los .sql no habria con [SQL-server](https://www.microsoft.com/en-us/sql-server).
-- Se armo una reunion al medio dia para coordinar formas de trabajo, pero quedamos en que [Servisofts](https://servisofts.com/) va a armar su entorno de pruebas, realizamos el desarrollo del robot y se lo instala en produccion con un supervisor.
+## 29/06/2023
 
+- Se crea server backend Java.
+- Se crea la base de datos Postgres.
+- Se crea la App ios y android y las tiendas.
+
+## 28/06/2023
+
+- Se efectua el primer pago.
+- Se crea la Organizacion de [DHM-DISTRIBUIDORA](https://github.com/DHM-DISTRIBUIDORA) en github.
+- Se crea el [Figma](https://www.figma.com/file/aG0RnrwDoTxHA6pcBHEKj4/Proyecto-DIB---Zaeli?type=design&node-id=0-1&mode=design&t=YfZZguhVXOF1JUMG-0) para iniciar el diseño.
+
+## 27/06/2023
+
+- Se firma el [Contrato](https://github.com/DHM-DISTRIBUIDORA/.github/files/11924558/Contrato.Responsabilidades.para.DIB.1.pdf) el dia 27/06/2023.
+- En el contrato dice que se inicia el 26/06/2023.
+- Se comprometen en pagar el 28/06/2023.
