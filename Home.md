@@ -43,3 +43,14 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 - Se armo una reunion al medio dia para coordinar formas de trabajo, pero quedamos en que [Servisofts](https://servisofts.com/) va a armar su entorno de pruebas, realizamos el desarrollo del robot y se lo instala en produccion con un supervisor.
 - Se finalizo el robot y se subio al servidor pero es necesario reiniciar el servidor para que tengan efecto los cambios de docker y levantar el robot.
 - Se necesita definir hacia donde va la App.
+- 13:00 se reinicio el servidor DHM.
+- 14:00 se quedo en los siguientes puntos a tratar.
+
+Puntos para la App
+1.	Que la aplicación pueda registrar un pedido en sistema
+2.	Ver los productos o inventario de su almacen
+3.	Que se pueda importar la información (en este caso que muestre automáticamente)
+4.	Que siga la terminación o numeración actual para la creación de un usuario o cliente, tal cual esta en la base de datos. Ej. Creación de nuevo usuario A0081
+5.	De ser posible mostrar algo de geolocalización
+Para tomar en cuenta:
+1.	Se prevé que el almacen sea dividido en 2 partes; Ej. DHM 1 y DHM 2, DHM 1 solo podrá vender ciertas categorías de productos y de igual manera DHM 2 otras categorías de productos.
