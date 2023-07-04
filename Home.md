@@ -24,7 +24,7 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 ## 29/06/2023
 
 - Se crea server backend Java.
-- Se crea la base de datos Postgres.
+- Se crea la base de datos [Postgres](https://www.postgresql.org/).
 - Se crea la App ios y android y las tiendas.
 
 ## 30/06/2023
