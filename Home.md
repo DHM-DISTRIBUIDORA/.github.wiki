@@ -61,10 +61,10 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 
 5.	De ser posible mostrar algo de geolocalización
 
-☣️ Qué cosas vamos a mostrar
+`☣️ Qué cosas vamos a mostrar`
 
 
 * Para tomar en cuenta:*
 1.	Se prevé que el almacen sea dividido en 2 partes; Ej. DHM 1 y DHM 2, DHM 1 solo podrá vender ciertas categorías de productos y de igual manera DHM 2 otras categorías de productos.
 
-☣️ Es necesario saber la relación entre la tabla dm_productos y la tabla `tbalm`. 
+☣️ Es necesario saber la relación entre la tabla `dm_productos` y la tabla `tbalm`. 
