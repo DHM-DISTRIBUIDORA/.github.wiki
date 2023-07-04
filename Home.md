@@ -41,3 +41,5 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 ## 03/07/2023
 - Al iniciar el dia despues de configurar el servidor el fin de semana, por haber instalado [VSCode](https://code.visualstudio.com/) se puso como predeterminado y no podian abrir los .sql no habria con [SQL-server](https://www.microsoft.com/en-us/sql-server).
 - Se armo una reunion al medio dia para coordinar formas de trabajo, pero quedamos en que [Servisofts](https://servisofts.com/) va a armar su entorno de pruebas, realizamos el desarrollo del robot y se lo instala en produccion con un supervisor.
+- Se finalizo el robot y se subio al servidor pero es necesario reiniciar el servidor para que tengan efecto los cambios de docker y levantar el robot.
+- Se necesita definir hacia donde va la App.
