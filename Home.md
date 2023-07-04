@@ -34,7 +34,7 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 - Detectamos que su servidor de base de datos es SQLServer 10.50.4000
 - Este server contiene 8 Bases de datos: "BDCONF", "DHM 2022", "DHM 2023", "DHM 2023 Junio", "DHM FISCAL 2", "DHM FISCAL 2023", "EJEMPLO", "ZAELI".
 - En los archivos php expuestos en el server para la anterior aplicacion se utilizaba la base de datos "DHM 2023" utilizaremos la misma.
-- Se instala docker al server para ejecutar un servicio jar que consuma una funcion de la base de datos.
+- Se instala [docker](https://www.docker.com/) al server para ejecutar un servicio jar que consuma una funcion de la base de datos.
 - Se instala VsCode para editar los archivos mas facilmente.
 - Se crea un html para que los archivos .php no esten a simple vista [Web](http://181.188.139.50:9090/DHM/)
 
