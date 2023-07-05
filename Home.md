@@ -72,3 +72,10 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 ☣️ Es necesario saber la relación entre la tabla `dm_categorias` y la tabla `tbalm`. 
 
 ☣️ Tienen imagenes de sus productos en su actual sistema? Y si es asi donde las encontramos.
+
+☣️ Es necesario saber para que se utiliza la tabla `dm_cabfac` y porque tiene latitud y longitud. 
+
+Las unicas tablas con latutid y longitud son 
+- `dm_cabfac` (Casi todos tienen)
+- `dm_clientes` (Ninguno tiene)
+- `tb_cli` (Algunos tienen)
