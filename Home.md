@@ -79,3 +79,9 @@ Las unicas tablas con latutid y longitud son
 - `dm_cabfac` (Casi todos tienen)
 - `dm_clientes` (Ninguno tiene)
 - `tb_cli` (Algunos tienen)
+
+## 05/07/2023
+- Interaccion con [Limbert](https://github.com/DHM-DISTRIBUIDORA/.github/wiki/Libert), nos comenta que van a abrir una nueva sucursal y tienen el problema que no estan en red por lo que necesita la cotizacion de una VPN para su nueva sucursal.
+
+- Se le pregunto sobre levantar el Docker desde la pc local bajo supervision.
+- Se le pregunto sobre que cosas vamos a mostrar en lat - long y me dijo que me comunique con [Biskmark]()
