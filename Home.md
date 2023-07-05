@@ -29,7 +29,7 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 
 ## 30/06/2023
 - Se crea esta Wiki.
-- Se tiene la primer interaccion con el cliente [Limbert](https://github.com/DHM-DISTRIBUIDORA/.github/wiki/Libert)
+- Se tiene la primer interaccion con el cliente [Limbert](Limbert)
 - El cliente nos Da los permisos para el anydesk y windows.
 - Detectamos que su servidor de base de datos es SQLServer 10.50.4000
 - Este server contiene 8 Bases de datos: "BDCONF", "DHM 2022", "DHM 2023", "DHM 2023 Junio", "DHM FISCAL 2", "DHM FISCAL 2023", "EJEMPLO", "ZAELI".
@@ -84,4 +84,4 @@ Las unicas tablas con latutid y longitud son
 - Interaccion con [Limbert](Limbert), nos comenta que van a abrir una nueva sucursal y tienen el problema que no estan en red por lo que necesita la cotizacion de una VPN para su nueva sucursal.
 
 - Se le pregunto sobre levantar el Docker desde la pc local bajo supervision.
-- Se le pregunto sobre que cosas vamos a mostrar en lat - long y me dijo que me comunique con [Biskmark](https://github.com/DHM-DISTRIBUIDORA/.github/wiki/Bismark)
+- Se le pregunto sobre que cosas vamos a mostrar en lat - long y me dijo que me comunique con [Biskmark](Bismark)
