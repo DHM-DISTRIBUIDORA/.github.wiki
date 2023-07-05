@@ -63,7 +63,7 @@ En esta seccion explicaremos paso a paso el desarrollo del nuevo sistema DHM-DIS
 
 5.	De ser posible mostrar algo de geolocalización
 
-`☣️ Qué cosas vamos a mostrar`
+☣️` Qué cosas vamos a mostrar`
 
 
 * Para tomar en cuenta:*
