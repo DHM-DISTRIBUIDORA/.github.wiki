@@ -3,9 +3,9 @@
 ![image](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/219b1bab-e6cb-4a4a-98f8-95c8a0e1595f)
 
 
-Empresa: DHM
-Cargo: Tecnico de soporte
-Telefono: +591 71683612
+- Empresa: DHM
+- Cargo: Tecnico de soporte
+- Telefono: +591 71683612
 
 
 Interacciones:
