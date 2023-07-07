@@ -85,3 +85,13 @@ Las unicas tablas con latutid y longitud son
 
 - Se le pregunto sobre levantar el Docker desde la pc local bajo supervision.
 - Se le pregunto sobre que cosas vamos a mostrar en lat - long y me dijo que me comunique con [Biskmark](Bismark)
+
+## 06/07/2023
+- Se terminó el CI/CD para la automatizacion las app en las tiendas.
+- Se realizó un gran avance en el desarrollo de la app.
+
+## 07/07/2023
+- ☣️ El proyecto se está retrazando por falta de los siguientes puntos.
+- ☣️ No se encuentra en el sistema de DHM ningun pedido registrado. O quiza no logramos encontrar las tablas correctas de los pedidos.
+- ☣️ Es necesario encender el docker desde el servidor de manera Fisica.
+
