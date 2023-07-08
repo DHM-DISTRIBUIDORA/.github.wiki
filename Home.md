@@ -101,3 +101,4 @@ Las unicas tablas con latutid y longitud son
 - ✅ Javier dice que [Limbert](Limbert) ya habilitó la virtualizacion por hadware en el servidor. 
 - ⚠️ revisar si levantaron el docker desktop. 
 - ☣️ seguimos con el pendiente de la tabla pedido. 
+- ☣️ Seguimos sin saber de donde sacan las imágenes. 
