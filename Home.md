@@ -94,4 +94,5 @@ Las unicas tablas con latutid y longitud son
 - ☣️ El proyecto se está retrazando por falta de los siguientes puntos.
 - ☣️ No se encuentra en el sistema de DHM ningun pedido registrado. O quiza no logramos encontrar las tablas correctas de los pedidos.
 - ☣️ Es necesario encender el docker desde el servidor de manera Fisica.
+- Para adelantar estamos avanzando en Usuarios
 
