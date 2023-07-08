@@ -98,5 +98,5 @@ Las unicas tablas con latutid y longitud son
 
 
 ## 08/07/2023
-- ✅ Javier dice que ya habilitaron la virtualizacion por hadware en el servidor. 
+- ✅ Javier dice que [Limbert](Limbert) ya habilitaron la virtualizacion por hadware en el servidor. 
 
