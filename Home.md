@@ -96,3 +96,7 @@ Las unicas tablas con latutid y longitud son
 - ☣️ Es necesario encender el docker desde el servidor de manera Fisica.
 - Para adelantar estamos avanzando en Usuarios
 
+
+## 08/07/2023
+- ✅ Javier dice que ya habilitaron la virtualizacion por hadware en el servidor. 
+
