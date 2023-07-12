@@ -125,3 +125,7 @@ Las unicas tablas con latutid y longitud son
 - Para poder seguir avanzando en esta etapa es necesario tener claro lo siguiente.
 
 - En el documento en la etapa 1, solicita textualmente `Registrar un pedido en el sistema ADMINSYS`, ☢️☢️☢️ es necesario saber que clace de pedido vamos a realizar, si es un pedido de compra como lo hacen en el sistema ADMINSYS, o es un pedido de venta cosa que no tiene el sistema ADMINSYS pero existe una tabla que alguien creo. Podemos utilizar esa tabla para realizar pedidos de venta si es que estos son los requeridos en el docuemnto. Quedamos a la espera de esta respuesta para continuar con el avance.
+
+## 12/07/2023
+- ✅ [Limbert](Limbert) habilito el puerto 9091 para la Api SqlServer.
+
