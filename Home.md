@@ -114,3 +114,4 @@ Las unicas tablas con latutid y longitud son
 - ☣️ seguimos con el pendiente de la tabla pedido. 
 - Se soluciono el problema del Jar (Habia que cambiar el .security en la instalacion del jkd).
 - Se inicio el robot de menera exitosa. ✅ 🈯️ 💹 ❇️ ✳️ ❎♍️ ♎️🟢🟩
+- ☣️ Ocurre un problema, actualmente el router ⚠️☢️ ☣️♋️ ♌️🈸 🈺
