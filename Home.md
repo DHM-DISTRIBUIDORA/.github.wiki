@@ -114,4 +114,4 @@ Las unicas tablas con latutid y longitud son
 - ☣️ seguimos con el pendiente de la tabla pedido. 
 - Se soluciono el problema del Jar (Habia que cambiar el .security en la instalacion del jkd).
 - Se inicio el robot de menera exitosa. ✅ 🈯️ 💹 ❇️ ✳️ ❎♍️ ♎️🟢🟩
-- ☣️ Ocurre un problema, actualmente el router ⚠️☢️ ☣️♋️ ♌️🈸 🈺
+- ☣️ Ocurre un problema, actualmente el router se encuentra haciendo un nateo del puero 9090 hacia el servidor, este puerto es utilizado para acceder a un Servicio Apache Tomcat que expone Un listado de archivos ´.php´ que vuelven vurnerable el servidor.
