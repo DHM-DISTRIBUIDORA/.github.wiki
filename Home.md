@@ -128,4 +128,6 @@ Las unicas tablas con latutid y longitud son
 
 ## 12/07/2023
 - ✅ [Limbert](Limbert) habilito el puerto 9091 para la Api SqlServer.
-
+- ☣️ Seguimos sin saber de donde sacan las imágenes. 
+- ☣️ Seguimos sin saber el tema del pedido
+- ✅ Reunion con DHM para coordinar mañana a las 4pm
