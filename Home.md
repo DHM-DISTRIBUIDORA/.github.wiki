@@ -121,6 +121,7 @@ Las unicas tablas con latutid y longitud son
 - Ya que no se obtuvo ninguna respuesta sobre la tabla pedido iniciamos nuestra propia investigacion.
 - Se leyo la documentacion del sistema ADMINSIS y se encontro una tabla pedido el el modulo de compras, lo que nos da a entender que hacer ordenes de compra y eso son pedidos.
 - No existe nigun pedido de ventas en el sistema ADMINSIS.
-- Sin embargo en la base de datos se encuentra la tabla `dm_pedido` que lleva un estandar de nomenclatura diferente a la del sistema ADMINSIS que todas sus tablas inician con el nombre `tb` 
+- Sin embargo en la base de datos se encuentra la tabla `dm_pedido` que lleva un estandar de nomenclatura diferente a la del sistema ADMINSIS que todas sus tablas inician con el nombre `tb`. Segun parece que alguien mas luego de los desarrolladores orginales del software intento generar algun pedido en el sistema. 
+- Para poder seguir avanzando en esta etapa es necesario tener claro lo siguiente.
 
-
+- En el documento en la etapa 1, solicita textualmente `Registrar un pedido en el sistema ADMINSYS`, ☢️☢️☢️ es necesario saber que clace de pedido vamos a realizar, si es un pedido de compra como lo hacen en el sistema ADMINSYS, o es un pedido de venta cosa que no tiene el sistema ADMINSYS pero existe una tabla que alguien creo. Podemos utilizar esa tabla para realizar pedidos de venta si es que estos son los requeridos en el docuemnto. Quedamos a la espera de esta respuesta para continuar con el avance.
