@@ -114,13 +114,13 @@ Las unicas tablas con latutid y longitud son
 - ☣️ seguimos con el pendiente de la tabla pedido. 
 - Se soluciono el problema del Jar (Habia que cambiar el .security en la instalacion del jkd).
 - Se inicio el robot de menera exitosa conectado con la base de datos SQlServer. ✅ 🈯️ 💹 ❇️ ✳️ ❎♍️ ♎️🟢🟩
-- ☣️ Ocurre un problema, actualmente el router se encuentra haciendo un nateo del puero 9090 hacia el servidor, este puerto es utilizado para acceder a un Servicio Apache Tomcat que expone Un listado de archivos ´.php´ que vuelven vulnerable la informacion de acceso al servidor.
+- ☣️ Ocurre un problema, actualmente el router se encuentra haciendo un nateo del puero 9090 hacia el servidor, este puerto es utilizado para acceder a un Servicio Apache Tomcat que expone Un listado de archivos `.php` que vuelven vulnerable la informacion de acceso al servidor.
 - Se recomienda desactivar el servicio tomcat (Si no se esta utilizando) y asignar el puerto 9090 al ´robot integrador´ ♍️
 - Otra alternativa seria asignar un nuevo puerto en el ruter (Pero esto dejaria vulnerable el servidor por los archivos php) ⚠️
 - ☣️ Seguimos sin saber de donde sacan las imágenes. 
 - Ya que no se obtuvo ninguna respuesta sobre la tabla pedido iniciamos nuestra propia investigacion.
 - Se leyo la documentacion del sistema ADMINSIS y se encontro una tabla pedido el el modulo de compras, lo que nos da a entender que hacer ordenes de compra y eso son pedidos.
 - No existe nigun pedido de ventas en el sistema ADMINSIS.
-- Sin embargo en la base de datos se encuentra la tabla ´dm_pedido´ que lleva un estandar de nomenclatura diferente a la del sistema ADMINSIS que todas sus tablas inician con el nombre ´tb´ 
+- Sin embargo en la base de datos se encuentra la tabla `dm_pedido` que lleva un estandar de nomenclatura diferente a la del sistema ADMINSIS que todas sus tablas inician con el nombre `tb` 
 
 
