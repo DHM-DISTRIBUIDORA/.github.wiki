@@ -12,4 +12,5 @@
 
 Interacciones:
 - 30/05/2023 Me dio los accesos de anyDesk y server windows
-- 05/07/2023 Me dio los accesos de anyDesk y server windows
+- 05/07/2023 
+- 12/07/2023 Habilito el puerto 9091 en el ruter para la API
