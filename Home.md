@@ -108,3 +108,9 @@ Las unicas tablas con latutid y longitud son
 - ☣️ seguimos con el pendiente de la tabla pedido. 
 - ☣️ Seguimos sin saber de donde sacan las imágenes. 
 - Se instalo el robot pero hay un problema al conectar el jar con la base de datos SqlServer
+
+## 11/07/2023
+- ✅ El servidor ya tiene Docker
+- ☣️ seguimos con el pendiente de la tabla pedido. 
+- Se soluciono el problema del Jar (Habia que cambiar el .security en la instalacion del jkd).
+- Se inicio el robot de menera exitosa. ✅ 🈯️ 💹 ❇️ ✳️ ❎♍️ ♎️🟢🟩
