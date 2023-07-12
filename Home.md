@@ -102,3 +102,9 @@ Las unicas tablas con latutid y longitud son
 - ⚠️ revisar si levantaron el docker desktop. 
 - ☣️ seguimos con el pendiente de la tabla pedido. 
 - ☣️ Seguimos sin saber de donde sacan las imágenes. 
+
+## 10/07/2023
+- ✅ El servidor ya tiene Docker
+- ☣️ seguimos con el pendiente de la tabla pedido. 
+- ☣️ Seguimos sin saber de donde sacan las imágenes. 
+- Se instalo el robot pero hay un problema al conectar el jar con la base de datos SqlServer
