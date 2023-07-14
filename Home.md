@@ -133,3 +133,6 @@ Las unicas tablas con latutid y longitud son
 - ☣️ Seguimos sin saber de donde sacan las imágenes. 
 - ☣️ Seguimos sin saber el tema del pedido
 - ☣️ Codigos de tbemp
+
+## 13/07/2023
+- ✅ Se realizo la reunion con [Biskmark](Bismark), se mostro que al hacer la venta se hace una nota de venta y esa nota de venta es un pedido. todo esta en video.
