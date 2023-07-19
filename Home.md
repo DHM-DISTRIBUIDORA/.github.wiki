@@ -183,7 +183,7 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
     "usumod": "BISMARK",
     "idemp": 41,
     "vcon": "0",
-    "vidzona": 119
+    "vidzona": 119 ✅
 }
 ```
 - tbcob (Cobranza)
