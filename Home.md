@@ -148,7 +148,7 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
 
 - tbvc (Cobranza a una venta)
 - tbven (Venta)
-´´´json
+```json
 {
     "vmpimp": 0,
     "vpint": 0,
@@ -185,7 +185,7 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
     "vcon": "0",
     "vidzona": 119
 }
-´´´
+```
 - tbcob (Cobranza)
 - tbsucesos (Eventos del sistema)
 - tbvd (Venta detalle)
