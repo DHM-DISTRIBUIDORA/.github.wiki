@@ -210,5 +210,35 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
 }
 ```
 - tbcob (Cobranza)
+```sql
+{
+    "idac": 0,
+    "idcob": 116537,
+    "cobidtg": 0,
+    "cimpus": 0,
+    "bord": 73,
+    "idven": 0,
+    "idcli": 0,
+    "idctabco": 0,
+    "cdoc": "VC-068662",
+    "cbtc": 0,
+    "cnrocon": "0",
+    "cimp": 0,
+    "cidcen": 0,
+    "cest": 1,
+    "cfec": "2023-07-19 00:00:00.0",
+    "cpagadocon": 4,
+    "sucreg": 0,
+    "fecmod": "2023-07-19 02:22:38.0",
+    "ctipodoc": 0,
+    "cbmoneda": 0,
+    "usumod": "BISMARK",
+    "idiv": 0,
+    "cobcambio": 0,
+    "idemp": 41,
+    "cdet": "Pago al contado Doc: VD-068302",
+    "ctipo": 1
+}
+```
 - tbsucesos (Eventos del sistema)
 - tbvd (Venta detalle)
