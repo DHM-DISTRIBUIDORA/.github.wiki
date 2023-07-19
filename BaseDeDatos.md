@@ -5,3 +5,8 @@ Servidor de base de datos
 - Data Base: DHM 2023
 
 
+
+### Datos modificados al hacer un pedido.
+#### tbven:
+  - idven: int -> autoincremental
+
