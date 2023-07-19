@@ -210,7 +210,7 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
 }
 ```
 - tbcob (Cobranza)
-```sql
+```json
 {
     "idac": 0,
     "idcob": 116537,
