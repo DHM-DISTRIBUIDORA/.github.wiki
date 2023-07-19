@@ -136,3 +136,18 @@ Las unicas tablas con latutid y longitud son
 
 ## 13/07/2023
 - ✅ Se realizo la reunion con [Biskmark](Bismark), se mostro que al hacer la venta se hace una nota de venta y esa nota de venta es un pedido. todo esta en video.
+
+## 18/07/2023
+- Resultado de analisis pedido.
+
+El pedido es una nota de entrega en el sistema ADMINSIS
+
+![image](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/6c2ed429-5ea2-4baa-9db6-6adf4adc6428)
+
+Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
+
+- tbvc (Cobranza a una venta)
+- tbven (Venta)
+- tbcob (Cobranza)
+- tbsucesos (Eventos del sistema)
+- tbvd (Venta detalle)
