@@ -147,6 +147,29 @@ El pedido es una nota de entrega en el sistema ADMINSIS
 Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
 
 - tbvc (Cobranza a una venta)
+```json
+{
+    "vcidcen": 0,
+    "idog": 0,
+    "vctipo": 0,
+    "idpl": 0,
+    "vctc": 1,
+    "vcdet": "Pago al contado Doc: VD-068302",
+    "idcob": 116537,
+    "vcidcta": 0,
+    "sucreg": 0,
+    "idven": 77648,
+    "vcimp": 4,
+    "fecmod": "2023-07-19 02:22:38.0",
+    "vcidg": 0,
+    "vcest": 1,
+    "vcimpus": 0.5747126405282259,
+    "vcidiv": 0,
+    "idvc": 117044,
+    "usumod": "BISMARK",
+    "idcmp": 0
+}
+```
 - tbven (Venta)
 ```json
 {
