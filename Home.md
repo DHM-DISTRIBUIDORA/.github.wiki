@@ -148,6 +148,44 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
 
 - tbvc (Cobranza a una venta)
 - tbven (Venta)
+´´´json
+{
+    "vmpimp": 0,
+    "vpint": 0,
+    "vmpid": 1,
+    "vanudesfin": 0,
+    "vdocid": 1,
+    "vcuoini": 0,
+    "idven": 77648,
+    "idcli": 2679,
+    "vnit": "2332706020",
+    "vemid": 0,
+    "vpla": 0,
+    "venest": 0,
+    "vnau": "0",
+    "vcli": "ARMINDA TORREZ",
+    "vefa": "V",
+    "vtipp": 0,
+    "vtipo": "VD",
+    "vtog": 0,
+    "vmoneda": 0,
+    "vtc": 6.96,
+    "vnum": 69633,
+    "vtipa": 0,
+    "vdet": "VENTA",
+    "vdesc": 0,
+    "sucreg": 0,
+    "vanumpimp": 0,
+    "fecmod": "2023-07-19 02:22:38.0",
+    "vdoc": "068302",
+    "vncuo": 0,
+    "vfec": "2023-07-19 00:00:00.0",
+    "usumod": "BISMARK",
+    "idemp": 41,
+    "vcon": "0",
+    "vidzona": 119
+}
+´´´
 - tbcob (Cobranza)
 - tbsucesos (Eventos del sistema)
 - tbvd (Venta detalle)
