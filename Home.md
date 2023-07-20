@@ -282,7 +282,7 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
     "vdserpreus": 0,
     "vddesotus": 0,
     "idvd": 167848,
-    "usumod": "BISMARK",
+    "usumod": "BISMARK", //✅
     "vdimpconus": 0,
     "idcentro": 0,
     "vddescus": 0,
