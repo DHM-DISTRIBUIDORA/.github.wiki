@@ -272,10 +272,10 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
     "vdcxu": 1,
     "vdpreconus": 0,
     "vdice": 0,
-    "vdpreus": 0.5747126405282259,
+    "vdpreus": 0.5747126405282259, //✅
     "vdtpreus": 0,
-    "vdunid": "BOLSA",
-    "fecmod": "2023-07-19 02:22:38.0",
+    "vdunid": "BOLSA", //✅
+    "fecmod": "2023-07-19 02:22:38.0", //✅
     "vddesc": 0,
     "vdidobj": 0,
     "vdest": 0,
@@ -293,7 +293,7 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
     "vddespp": 0,
     "idprd": 349, //✅
     "idalm": 1,
-    "idven": 77648,
+    "idven": 77648, //✅
     "vddespr": 0,
     "vdpcos": 2.719473,
     "vdanuice": 0,
