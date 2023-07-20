@@ -244,12 +244,12 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
 ```json
 {
     "scsdetalle": "Registro de ventas",
-    "scsredpc": "SERVIDORDHM",
-    "scsventana": "Facturación",
-    "scsversion": "1.0.3667",
+    "scsredpc": "SERVIDORDHM", //✅
+    "scsventana": "Facturación", //✅
+    "scsversion": "1.0.3667", //✅
     "scsaccion": "NUEVO",
     "scstipo": "S",
-    "scshora": "2023-07-19 02:22:38.597",
+    "scshora": "2023-07-19 02:22:38.597", //✅
     "scsiddoc": 77648,
     "scstabla": "tbven,tbvd,tbcob,tbvc",
     "scsusuario": "BISMARK", //✅
