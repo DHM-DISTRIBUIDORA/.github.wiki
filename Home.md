@@ -180,33 +180,33 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
     "vdocid": 1,
     "vcuoini": 0,
     "idven": 77648,
-    "idcli": 2679,
-    "vnit": "2332706020",
+    "idcli": 2679, //✅
+    "vnit": "2332706020", //✅
     "vemid": 0,
     "vpla": 0,
     "venest": 0,
     "vnau": "0",
-    "vcli": "ARMINDA TORREZ",
+    "vcli": "ARMINDA TORREZ", //✅
     "vefa": "V",
     "vtipp": 0,
     "vtipo": "VD",
     "vtog": 0,
     "vmoneda": 0,
     "vtc": 6.96,
-    "vnum": 69633,
+    "vnum": 69633, //✅
     "vtipa": 0,
-    "vdet": "VENTA",
+    "vdet": "VENTA", //✅
     "vdesc": 0,
     "sucreg": 0,
     "vanumpimp": 0,
     "fecmod": "2023-07-19 02:22:38.0",
-    "vdoc": "068302",
+    "vdoc": "068302", //✅
     "vncuo": 0,
-    "vfec": "2023-07-19 00:00:00.0",
-    "usumod": "BISMARK",
-    "idemp": 41,
+    "vfec": "2023-07-19 00:00:00.0", //✅
+    "usumod": "BISMARK", //✅
+    "idemp": 41, //✅
     "vcon": "0",
-    "vidzona": 119 ✅
+    "vidzona": 119  //✅
 }
 ```
 - tbcob (Cobranza)
@@ -220,23 +220,23 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
     "idven": 0,
     "idcli": 0,
     "idctabco": 0,
-    "cdoc": "VC-068662",
+    "cdoc": "VC-068662", //✅
     "cbtc": 0,
     "cnrocon": "0",
     "cimp": 0,
     "cidcen": 0,
     "cest": 1,
-    "cfec": "2023-07-19 00:00:00.0",
+    "cfec": "2023-07-19 00:00:00.0", //✅
     "cpagadocon": 4,
     "sucreg": 0,
-    "fecmod": "2023-07-19 02:22:38.0",
+    "fecmod": "2023-07-19 02:22:38.0", //✅
     "ctipodoc": 0,
     "cbmoneda": 0,
-    "usumod": "BISMARK",
+    "usumod": "BISMARK", //✅
     "idiv": 0,
     "cobcambio": 0,
     "idemp": 41,
-    "cdet": "Pago al contado Doc: VD-068302",
+    "cdet": "Pago al contado Doc: VD-068302", //✅
     "ctipo": 1
 }
 ```
@@ -252,7 +252,7 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
     "scshora": "2023-07-19 02:22:38.597",
     "scsiddoc": 77648,
     "scstabla": "tbven,tbvd,tbcob,tbvc",
-    "scsusuario": "BISMARK",
+    "scsusuario": "BISMARK", //✅
     "scsfechadoc": "2023-07-19 00:00:00.0",
     "idscs": 142424,
     "scsnrodoc": "068302"
