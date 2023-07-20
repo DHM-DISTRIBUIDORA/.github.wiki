@@ -289,9 +289,9 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
     "vdiceus": 0,
     "vdimpus": 0.5747126405282259,
     "vdtpre": 2,
-    "vdcan": 1,
+    "vdcan": 1, //✅
     "vddespp": 0,
-    "idprd": 349,
+    "idprd": 349, //✅
     "idalm": 1,
     "idven": 77648,
     "vddespr": 0,
