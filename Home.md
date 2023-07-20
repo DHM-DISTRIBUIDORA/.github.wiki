@@ -154,19 +154,19 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
     "vctipo": 0,
     "idpl": 0,
     "vctc": 1,
-    "vcdet": "Pago al contado Doc: VD-068302",
+    "vcdet": "Pago al contado Doc: VD-068302", //✅
     "idcob": 116537,
     "vcidcta": 0,
     "sucreg": 0,
-    "idven": 77648,
+    "idven": 77648, //✅
     "vcimp": 4,
     "fecmod": "2023-07-19 02:22:38.0",
     "vcidg": 0,
     "vcest": 1,
-    "vcimpus": 0.5747126405282259,
+    "vcimpus": 0.5747126405282259, //✅
     "vcidiv": 0,
-    "idvc": 117044,
-    "usumod": "BISMARK",
+    "idvc": 117044, //✅
+    "usumod": "BISMARK", //✅
     "idcmp": 0
 }
 ```
