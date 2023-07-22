@@ -313,3 +313,12 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
     "vddesot": 0
 }
 ```
+
+## 19/07/2023
+- ✅ Ya sabiendo como funciona el pedido se inicio con el carrito de compras por parte del cliente.
+- ✅ Se arma la estructura y forma del sistema.
+
+
+## 20/07/2023
+- ✅ Se crea el primer pedido afectando a las tablas necesarias, es un pedido (Beta) todavia tenemos campos pendientes por analizar.
+- ✅ Se crean los perfiles de Vendedor, Transportista y Cliente
