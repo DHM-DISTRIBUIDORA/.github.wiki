@@ -316,7 +316,7 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
 
 ## 19/07/2023
 - ✅ Ya sabiendo como funciona el pedido se inicio con el carrito de compras por parte del cliente.
-- ✅ Se arma la estructura y forma del sistema.
+- ✅ Se arma la [estructura y forma](Estructura-y-forma-del-sistema) del sistema.
 
 
 ## 20/07/2023
