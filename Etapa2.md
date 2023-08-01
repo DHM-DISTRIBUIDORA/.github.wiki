@@ -3,4 +3,18 @@
 
 ## 31/07/2023
 
-- Se inicio con la vista de los clientes de un venedor en el mapa.
+- En el documento se encuentra el siguiente formato.
+
+### Registros nuevos o Registrar conductor
+
+#### Visitas a tiendas
+- Mostrar todas las tiendas por ubicación asignada
+- Mostrar en mapa todos los clientes y ruta asignada por vendedor
+- Mostrar en mapa todos los clientes que realizaron un pedido
+
+#### Geolocalización
+- Asignación de ubicación a los vendedores (levantar pedido)
+- Asignación de ubicación a los conductores (cobrar pedidos)
+- Mostrar en mapa todos los clientes que no realizaron un pedido
+- Mostrar estadística de los productos más vendidos
+- Ubicación tiempo real vendedores y conductores.
