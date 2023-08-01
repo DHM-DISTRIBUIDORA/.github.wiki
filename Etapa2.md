@@ -18,6 +18,15 @@
 - Mostrar estadística de los productos más vendidos
 - Ubicación tiempo real vendedores y conductores.
 
-Inicialmente se crea un acceso al mapa de clientes desde el perfil del vendedor (Esto para mejorar el tema de rendimiento al reducir la cantidad de clientes a solo los del vendedor)
+- ✅ Inicialmente se crea un acceso al mapa de clientes desde el perfil del vendedor (Esto para mejorar el tema de rendimiento al reducir la cantidad de clientes a solo los del vendedor)
+- ☣️ El marker contendra un circulo con la cantidad de pedidos pendientes de entrega de cada cliente.
+- ☣️ Al dar click en el marker nos direcciona al perfil del cliente en el cual podremos ver:
+- ☣️ Cantidad de compras
+- ☣️ Cantidad de pedidos
+- ☣️ Menor compra
+- ☣️ Mayor compra
+- ☣️ Ultima compra
+- ☣️ Primer compra
+- ☣️ Grafico de compras y pedidos
 
 
