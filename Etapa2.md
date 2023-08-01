@@ -25,8 +25,8 @@
 - ✅ Cantidad de pedidos
 - ✅ Menor compra
 - ✅ Mayor compra
-- ☣️ Ultima compra
-- ☣️ Primer compra
+- ✅ Ultima compra
+- ✅ Primer compra
 - ☣️ Grafico de compras y pedidos
 
 
