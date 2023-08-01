@@ -21,8 +21,10 @@ Los servidores de servisofts almacenan su propia informacion y se encargan de ge
 
 Al finalizar la app el objetivo es tener 4 actores.
 
-### Administrador (Hace todo).
--
+### Administrador (Hace todo y ...
+- Tiene un mapa con la ubicacion de todos sus vendedores activos)
+- Tiene un mapa con la ubicacion de todos sus repartidores activos)
+- Reporte por analizar
 
 
 ### Vendedor (Sale a realizar ventas 'pedidos' a sus diferentes clientes).
