@@ -23,8 +23,8 @@
 - ☣️ Al dar click en el marker nos direcciona al perfil del cliente en el cual podremos ver:
 - ☣️ Cantidad de compras
 - ☣️ Cantidad de pedidos
-- ☣️ Menor compra
-- ☣️ Mayor compra
+- ✅ Menor compra
+- ✅ Mayor compra
 - ☣️ Ultima compra
 - ☣️ Primer compra
 - ☣️ Grafico de compras y pedidos
