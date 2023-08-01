@@ -5,7 +5,8 @@ En esta seccion explicaremos paso a paso el el sistema DHM-DISTRIBUIDORA.
 
 - [Server](server)
 - [Base de datos](BaseDeDatos)
-- [Ver nuestra web](http://181.188.139.50:9090/DHM/)
+- [Admisis php](http://181.188.139.50:9090/DHM/)
+- [Servisofts App](https://dhm.servisofts.com/)
 
 # Etapas de desarrollo
 
