@@ -2,3 +2,5 @@
 
 
 ## 31/07/2023
+
+- Se inicio con la vista de los clientes de un venedor en el mapa.
