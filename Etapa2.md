@@ -19,4 +19,6 @@
 - Mostrar estadística de los productos más vendidos
 - Ubicación tiempo real vendedores y conductores.
 
-Inicialmente se crea un acceso al mapa de clientes desde el perfil del vendedor (Esto para mejorar el tema de rendimiento al reducir la cantidad de clientes a solo los del conductor)
+Inicialmente se crea un acceso al mapa de clientes desde el perfil del vendedor (Esto para mejorar el tema de rendimiento al reducir la cantidad de clientes a solo los del vendedor)
+
+
