@@ -314,3 +314,7 @@ Al realizar una nota de entrega el sistema ADMINSYS afecta 5 tablas.
 ## 20/07/2023
 - ✅ Se crea el primer pedido afectando a las tablas necesarias, es un pedido (Beta) todavia tenemos campos pendientes por analizar.
 - ✅ Se crean los perfiles de Vendedor, Transportista y Cliente
+
+## 27/07/2023
+- ✅ Se realiza con exito la reunion.
+- ☣️ No logramos realizar un pedido en vivo porque tenemos un problema en el tipo de dato de envio se subsanara al iniciar la siguiente etapa.
