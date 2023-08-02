@@ -21,6 +21,7 @@
 
 ## Tareas
 
+### 01/08/2023
 - ✅ Inicialmente se crea un acceso al mapa de clientes desde el perfil del vendedor (Esto para mejorar el tema de rendimiento al reducir la cantidad de clientes a solo los del vendedor)
 - ☣️ El marker contendra un circulo con la cantidad de pedidos pendientes de entrega de cada cliente.
 - ☣️ Al dar click en el marker nos direcciona al perfil del cliente en el cual podremos ver:
@@ -33,3 +34,7 @@
 - ☣️ Grafico de compras y pedidos
 
 
+### 02/08/2023
+- ☣️ El marker contendra un circulo con la cantidad de pedidos pendientes de entrega de cada cliente.
+- ☣️ Al dar click en el marker nos direcciona al perfil del cliente en el cual podremos ver
+- ☣️ Grafico de compras y pedidos
