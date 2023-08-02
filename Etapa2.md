@@ -4,7 +4,8 @@
 
 - En el documento se encuentra el siguiente formato.
 
-### Registros nuevos o Registrar conductor
+### Registros nuevos 
+- Registrar conductor
 
 #### Visitas a tiendas
 - Mostrar todas las tiendas por ubicación asignada
