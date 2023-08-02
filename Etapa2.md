@@ -38,3 +38,5 @@
 - ☣️ El marker contendra un circulo con la cantidad de pedidos pendientes de entrega de cada cliente.
 - ☣️ Al dar click en el marker nos direcciona al perfil del cliente en el cual podremos ver
 - ☣️ Grafico de compras y pedidos
+- ✅ Cambiar el redireccionamiento desde el listado de clientes del vendedor cambiar del pedido al perfil cliente.
+- ✅ Agregar boton de pedido al perfil de cliente.
