@@ -42,27 +42,37 @@
 - ✅ Agregar boton de pedido al perfil de cliente.
 
 ### 07/08/2023
--
+- ✅ Modificacion del perfil del vendedor con reportes actualizados, mayor venta, mayo pedido.
+- ✅ Se corrigio el error al realizar el pedido en el server.
 
 ### 08/08/2023
--
+- ✅ Modificacion del perfil del cliente con reportes actualizados, ubicacion, cantidad de compras, etc.
 
 ### 09/08/2023
--
+- ✅ Se muestra la ubicacion de las tiendas por zona.
+- ✅ Se muestra la ubicacion de las tiendas por vendedor.
 
 ### 10/08/2023
--
+- ✅ Se Analiza la base DHM de pedidos y cobranzas
 
 ### 11/08/2023
--
-
+- ✅ Agregando rastreo en backgroud.
+- ✅ Iniciando el diseño de los mapas.
+- ✅ Perfeccionando el manejo entre ventanas para una mejora en el UX.
 
 ### 14/08/2023
--
+- ✅ Inicio de implementacion de grafico de pedidos.
+- ✅ Inicio de implementacion de grafico de compras.
+- ✅ Inicio de implementacion de grafico de ventas.
 
 ### 15/08/2023
--
+- ☣️ Analisis de edicion de cliente. (Faltan ocultar datos)
 
 ### 16/08/2023
--
+- ✅ Al editar el cliente, cuando presiones clilat aparece el mapa para cambiar la ubicacion.
+- ✅ ☣️ Avance detenido, es necesario resolver los siguientes puntos de la etapa.
+     - ☣️ Asignacion de ubicacion a los vendedores (Levantar pedido)
+     - ☣️ Asignacion de ubicacion a los conductores (Cobrar pedido)
+
+- ☣️☣️☣️ Segun nuestro entender asignacion de ubicaciones se refiere a un ruteo antes de salir a levantar y cobrar pedidos, es necesario que nos detallen digan el alcande de su sistema, Si tiene la capacidad de realizar ruteos, o la app debera hacerla.
 
