@@ -40,3 +40,13 @@
 - ☣️ Grafico de compras y pedidos
 - ✅ Cambiar el redireccionamiento desde el listado de clientes del vendedor cambiar del pedido al perfil cliente.
 - ✅ Agregar boton de pedido al perfil de cliente.
+
+### 07/08/2023
+### 08/08/2023
+### 09/08/2023
+### 10/08/2023
+### 11/08/2023
+
+### 14/08/2023
+### 15/08/2023
+### 16/08/2023
