@@ -75,7 +75,6 @@
      - ☣️ Asignacion de ubicacion a los conductores (Cobrar pedido)
 
 - ☣️☣️☣️ Segun nuestro entender asignacion de ubicaciones se refiere a un ruteo antes de salir a levantar y cobrar pedidos, es necesario que nos detallen digan el alcande de su sistema, Si tiene la capacidad de realizar ruteos, o la app debera hacerla.
-- ☣️ Se intento coordinar una reunion pero no se logro por temas de que ya sobrepasaban las 5 de la tarde.
 
 
 ### 18/08/2023
