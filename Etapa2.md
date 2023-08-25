@@ -78,4 +78,4 @@
 
 
 ### 18/08/2023
-- ☣️ Se intento coordinar una reunion pero no se logro por temas de que ya sobrepasaban las 5 de la tarde.
+- ☣️ Se intento coordinar una reunion pero no se logro.
