@@ -1,5 +1,8 @@
 # Manual de uso para DHM App
 
+![image](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/a3e90cca-dc02-4a91-a1af-32c4899f9891)
+
+
 Bienvenido a la app para el manejo del sistema admisis.
 
 Esta app maneja diferentes roles y permisos por lo cual nos enfocaremos en el procedimiento de cada rol para que sea mas entendible.
