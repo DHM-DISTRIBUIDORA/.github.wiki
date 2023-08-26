@@ -195,7 +195,7 @@ tbprdgrp |   |  
 
 
 ### 23/08/2023
-- 
+- Se inicia el manual de uso de la aplicacion. Puedes verlo [aqui](manual).
 
 ### 24/08/2023
 - 
