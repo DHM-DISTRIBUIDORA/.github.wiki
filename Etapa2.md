@@ -81,7 +81,8 @@
 - ☣️ Se intento coordinar una reunion pero no se logro.
 
 ### 21/08/2023
-- 
+- ✅ El marker contendra un circulo con la cantidad de pedidos pendientes de entrega de cada cliente.
+- ✅ Al dar click en el marker nos direcciona al perfil del cliente en el cual podremos ver:
 
 ### 22/08/2023
 - 
