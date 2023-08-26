@@ -125,10 +125,10 @@ tbcoldes |   | 34
 tbcat | ? | 28
 tbusc |   | 27
 tbprv | Proveedor | 24
-tbcanal |   | 22
-tbCortes |   | 17
+tbcanal | Tipo cliente | 22
+tbCortes | (Cortes de moneda) | 17
 tbbtipp |   | 10
-tbvismot |   | 8
+tbvismot | Tipos de estado visita | 8
 tbdosif |   | 7
 tbbtiptcom |   | 5
 tbitemub |   | 5
@@ -136,15 +136,15 @@ tbclirg |   | 4
 tbalm | Almacen | 4
 tbpDet |   | 4
 tbbtipt |   | 3
-tbbtiptcom2 |   | 3
-tbvistipo |   | 3
-tbvtp |   | 2
+tbbtiptcom2 | Tipo compra | 3
+tbvistipo | Tipo de visita | 3
+tbvtp | V (Contado / Credito) | 2
 tbpro |   | 2
-tbbmod |   | 2
+tbbmod | (Contado / Credito) | 2
 tbfcom |   | 2
 tbloc |   | 1
 sysdiagrams |   | 1
-tbsuc |   | 1
+tbsuc | Sucursal | 1
 tbveh |   |  
 tbudet |   |  
 tbunicat |   |  
@@ -192,6 +192,7 @@ tbprdmarca |   |  
 tbprdmotor |   |  
 tbprdfor |   |  
 tbprdgrp |   |  
+
 
 ### 23/08/2023
 - 
