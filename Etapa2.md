@@ -86,7 +86,112 @@
 - ☣️ Grafico de compras y pedidos
 
 ### 22/08/2023
-- 
+- Se realizo un analisis completo de la base de datos del Adminsis:
+
+TableName | Nombre | RowCounts
+-- | -- | --
+tbvd | Venta detalle | 150935
+tbsucesos | Logs | 142470
+tbcob | Cobro | 111119
+tbven | Venta | 69813
+dm_log |   | 66860
+tbvc | Venta Cobro | 66660
+dm_cabfac |   | 49941
+tbtgac |   | 37451
+tbcli | Clientes | 36596
+tbtrdet |   | 11736
+tbTran |   | 11733
+tbiv |   | 5705
+tbcd | Compra detalle | 4157
+tbtg |   | 2453
+tbcbtes |   | 2034
+tbcom | Compra | 1323
+tbcp | Cobro Pago | 1016
+tbprd | Productos | 1014
+tbzon | Zonas | 469
+tbpag | Pagos | 440
+dm_docdet |   | 371
+tbCtas |   | 356
+tbaj |   | 321
+tbTC | Tipo de cambio | 222
+tbemp | Empleados | 143
+dm_doccab |   | 116
+tbprdlin | Categoria del producto | 94
+tbwcols |   | 65
+tbtras |   | 49
+tbds |   | 47
+tbdsd |   | 47
+tbcoldes |   | 34
+tbcat | ? | 28
+tbusc |   | 27
+tbprv | Proveedor | 24
+tbcanal |   | 22
+tbCortes |   | 17
+tbbtipp |   | 10
+tbvismot |   | 8
+tbdosif |   | 7
+tbbtiptcom |   | 5
+tbitemub |   | 5
+tbclirg |   | 4
+tbalm | Almacen | 4
+tbpDet |   | 4
+tbbtipt |   | 3
+tbbtiptcom2 |   | 3
+tbvistipo |   | 3
+tbvtp |   | 2
+tbpro |   | 2
+tbbmod |   | 2
+tbfcom |   | 2
+tbloc |   | 1
+sysdiagrams |   | 1
+tbsuc |   | 1
+tbveh |   |  
+tbudet |   |  
+tbunicat |   |  
+tbusalm |   |  
+tbzongr |   |  
+tbzp |   |  
+tbvenadic |   |  
+tbvenobj |   |  
+tbvis |   |  
+tbac |   |  
+tbadic |   |  
+tbag |   |  
+dm_pago |   |  
+dm_visitas |   |  
+tbalmlin |   |  
+tbap |   |  
+tbciu |   |  
+tbcliprec |   |  
+tbcmp |   |  
+tbcmp_prv |   |  
+tbcmu |   |  
+tbmarcaexp |   |  
+tbnef |   |  
+tbobj |   |  
+tbobjuni |   |  
+tbog |   |  
+tboi |   |  
+tbort |   |  
+tbctrgrp |   |  
+tbctsret |   |  
+tbdep |   |  
+tbfcomimp |   |  
+tbfven |   |  
+tbfvenimp |   |  
+tbgastos |   |  
+tbica |   |  
+tbinicaja |   |  
+tbfac |   |  
+tbfacpl |   |  
+tbprvzon |   |  
+tbren |   |  
+tbrutadia |   |  
+tbse |   |  
+tbprdmarca |   |  
+tbprdmotor |   |  
+tbprdfor |   |  
+tbprdgrp |   |  
 
 ### 23/08/2023
 - 
