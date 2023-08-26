@@ -1,4 +1,4 @@
-# Manual de uso para Dhm App
+# Manual de uso para DHM App
 
 Bienvenido a la app para el manejo del sistema admisis.
 
