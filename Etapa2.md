@@ -112,13 +112,13 @@ tbzon | Zonas | 469
 tbpag | Pagos | 440
 dm_docdet |   | 371
 tbCtas |   | 356
-tbaj |   | 321
+tbaj | Ajustes | 321
 tbTC | Tipo de cambio | 222
 tbemp | Empleados | 143
 dm_doccab |   | 116
 tbprdlin | Categoria del producto | 94
 tbwcols |   | 65
-tbtras |   | 49
+tbtras | Traspaso ede prodctos entre almacen | 49
 tbds |   | 47
 tbdsd |   | 47
 tbcoldes |   | 34
