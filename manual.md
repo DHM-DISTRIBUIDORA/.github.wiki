@@ -12,7 +12,21 @@ Iniciamos.
 Cualquier persona puede ingresar a la playstore o a appstore y descargarse la app DHM.
 Una vez descargada pueden ver los productos que tenemos en almacen con stock disponible.
 
+Para poder ingresar y utilizar la aplicacion es necesario estar registrado en la app.
+
+Al registrarte simplemente eres un usuario de la app con los siguientes beneficios.
+
+-
+-
+-
+-
+
 
 ## Vendedor
+
+- Si te homologas con un empleado que es vendedor en el sistema adminsis entonces tendras los permisos de un vendedor.
+- A continuacion la pantalla principal del vendedor.
+
+
 
 - El vendedor es una persona que esta registrada en el sistema admisis, se registra en la app 
