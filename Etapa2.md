@@ -204,5 +204,5 @@ tbprdgrp |   |  
 - ✅ El día de la raunion es Sabado, la cambiamos para el dia lunes.
 
 ### 28/08/2023
-- ✅ Se realizó la reunion en las nuevas Oficinas de Dhm, con [Biskmark](Bismark), Ruddy y Ricardo.
+- ✅ Se realizó la reunion en las nuevas Oficinas de Dhm, con [Biskmark](Bismark), @ruddypazd y @rickypazd.
 - ✅ Se mostró en perfil del vendedor.
