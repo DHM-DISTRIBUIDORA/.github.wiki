@@ -205,4 +205,4 @@ tbprdgrp |   |  
 
 ### 28/08/2023
 - ✅ Se realizó la reunion en las nuevas Oficinas de Dhm, con [Biskmark](Bismark), @ruddypazd y @rickypazd.
-- ✅ Se mostró en perfil del vendedor.
+- ✅ Se mostró el perfil del vendedor.
