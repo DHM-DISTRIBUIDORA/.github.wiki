@@ -198,4 +198,14 @@ tbprdgrp |   |  
 - Se inicia el manual de uso de la aplicacion. Puedes verlo [aqui](manual).
 
 ### 24/08/2023
-- 
+- Se realizo lo pendiente para la reunion.
+
+### 26/08/2023
+- ✅ El día de la raunion es Sabado, la cambiamos para el dia lunes.
+
+### 28/08/2023
+- ✅ Se realizó la reunion en las nuevas Oficinas de Dhm, con [Biskmark](Bismark), Ruddy y Ricardo.
+- ✅ Se mostró en perfil del vendedor.
+![WhatsApp Image 2023-08-29 at 10 50 14 PM](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/34dc3fe6-0346-4442-9490-a6ca731bf394)
+
+- ✅ 
