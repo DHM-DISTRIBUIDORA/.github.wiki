@@ -206,3 +206,7 @@ tbprdgrp |   |  
 ### 28/08/2023
 - ✅ Se realizó la reunion en las nuevas Oficinas de Dhm, con [Biskmark](Bismark), @ruddypazd y @rickypazd.
 - ✅ Se mostró el perfil del vendedor.
+
+### 31/08/2023
+- ✅ Reunión con limber para configurar el entorno de pruebas en la api. 
+- ✅ Se configuro exitosamente la api a la base de datos de pruebas "DHM 2023 PRUEBA"
