@@ -17,7 +17,7 @@ Cambiar el nombre de un  producto desde servisofts | ✅ ok |  
 Cambiar el nombre de un  producto desde adminsys | ✅ ok |  
 Cambiar el nombre de un  vendedor desde servisofts | ☣️ FAILED | "La   conversión del tipo de datos varchar en datetime produjo un valor fuera de   intervalo."
 Cambiar el nombre de un  vendedor desde adminsys | ✅ ok |  
-cantidad de pedidos de un   vendedor | FAILED | No devolvio nada la consulta siendo que el vendor yesin tenia   pedidos "idemp = 28"
+cantidad de pedidos de un   vendedor | ☣️ FAILED | No devolvio nada la consulta siendo que el vendor yesin tenia   pedidos "idemp = 28"
 Cambiar el nombre de una zona adminsys | ✅ ok |  
 Cambiar el nombre de una zona   servisofts (MONTERO) | ☣️ FAILED | error: "Los datos de cadena o   binarios se truncarían." Quisas coloque   espacio en el codigo.
 Cambiar el nombre de una zona servisofts | ✅ ok |  
