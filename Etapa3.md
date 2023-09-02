@@ -10,7 +10,7 @@
 
 Nombre   de la prueba | Resultado |  
 -- | -- | --
-Prueba del stock de los productos | ok |  
+Prueba del stock de los productos | ✅ ok |  
 Cambiar el nombre de una   categoria desde servisofts | ☣️ FAILED | "La   conversión del tipo de datos varchar en datetime produjo un valor fuera de   intervalo."
 Cambiar el nombre de una categoria desde   el adminsys | ✅ ok |  
 Cambiar el nombre de un  producto desde servisofts | ✅ ok |  
