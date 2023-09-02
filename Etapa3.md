@@ -28,5 +28,5 @@ Cambiar el nombre de una zona servisofts | ✅ ok |  
 Realizar pedido desde   servisofts no salio | ☣️ FAILED | Verificar el 087872 ese realizo el hay q ver que tiene de   diferente.
 
 
-![Video de la reunión por zoom](https://www.youtube.com/watch?v=9JKzcsb7vA4)
+[Video de la reunión por zoom](https://www.youtube.com/watch?v=9JKzcsb7vA4)
 
