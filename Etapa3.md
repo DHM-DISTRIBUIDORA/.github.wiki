@@ -32,15 +32,15 @@ Realizar pedido desde   servisofts no salio | ☣️ FAILED | Verificar el 08787
 
 Prueba | 05/09/2023
 -- | --
-Cambiar le nombre de una categoria desde el adminsys y que se vea reflejado en la app servisofts. | OK
-Cambiar el nombre de una categoria desde la app servisofts y que se vea reflejado en el adminsys. | OK
-Cambiar el nombre de un producto desde el adminsys y que se vea reflejado en la app servisofts. | OK
-Cambiar el nombre de un producto desde la app servisofts y que se vea reflejado en el adminsys. | OK
-Cambiar el nombre de un empleado desde el adminsys y que se vea reflejado en la app servisofts. | OK
-Cambiar el nombre de un empleado desde la app servisofts y que se vea reflejado en el adminsys. | OK
-Cambiar el nombre de una zona desde el adminsys y que se vea reflejado en la app servisofts. | OK
-Cambiar el nombre de una zona desde la app servisofts y que se vea reflejado en el adminsys. | OK
-Realizar compras facturadas desde la app servisofts. | OK
-Realizar pedidos desde la app servisofts. | OK
+Cambiar le nombre de una categoria desde el adminsys y que se vea reflejado en la app servisofts. | ✅ OK
+Cambiar el nombre de una categoria desde la app servisofts y que se vea reflejado en el adminsys. | ✅ OK
+Cambiar el nombre de un producto desde el adminsys y que se vea reflejado en la app servisofts. | ✅ OK
+Cambiar el nombre de un producto desde la app servisofts y que se vea reflejado en el adminsys. | ✅ OK
+Cambiar el nombre de un empleado desde el adminsys y que se vea reflejado en la app servisofts. | ✅ OK
+Cambiar el nombre de un empleado desde la app servisofts y que se vea reflejado en el adminsys. | ✅ OK
+Cambiar el nombre de una zona desde el adminsys y que se vea reflejado en la app servisofts. | ✅ OK
+Cambiar el nombre de una zona desde la app servisofts y que se vea reflejado en el adminsys. | ✅ OK
+Realizar compras facturadas desde la app servisofts. | ✅ OK
+Realizar pedidos desde la app servisofts. | ✅ OK
 
 
