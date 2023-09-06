@@ -43,4 +43,4 @@ Cambiar el nombre de una zona desde la app servisofts y que se vea reflejado en 
 Realizar compras facturadas desde la app servisofts. | ✅ OK
 Realizar pedidos desde la app servisofts. | ✅ OK
 
-
+[Reunion para demostracion de reserva de pedidos](https://youtu.be/R-LkfANzn74?si=GGjd4lyzZQG9RSkQ)
