@@ -24,7 +24,7 @@ Cambiar el nombre de una zona servisofts | ✅ ok |  
 Realizar pedido desde   servisofts no salio | ☣️ FAILED | Verificar el 087872 ese realizo el hay q ver que tiene de   diferente.
 
 
-[Video de la reunión por zoom con biskmar y ricky](https://www.youtube.com/watch?v=9JKzcsb7vA4)
+[Video de la reunión](https://www.youtube.com/watch?v=9JKzcsb7vA4)
 
 
 ### 05/09/2023
@@ -43,4 +43,4 @@ Cambiar el nombre de una zona desde la app servisofts y que se vea reflejado en 
 Realizar compras facturadas desde la app servisofts. | ✅ OK
 Realizar pedidos desde la app servisofts. | ✅ OK
 
-[Reunion para demostracion de reserva de pedidos biskmar y ricky](https://youtu.be/R-LkfANzn74?si=GGjd4lyzZQG9RSkQ)
+[Video de la reunion](https://youtu.be/R-LkfANzn74?si=GGjd4lyzZQG9RSkQ)
