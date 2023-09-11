@@ -44,3 +44,6 @@ Realizar compras facturadas desde la app servisofts. | ✅ OK
 Realizar pedidos desde la app servisofts. | ✅ OK
 
 [Video de la reunion](https://youtu.be/R-LkfANzn74?si=GGjd4lyzZQG9RSkQ)
+
+# 11/09/2023
+- Configurando la app para iniciar pruebas reales con los vendedores el dia 13/09/2023 
