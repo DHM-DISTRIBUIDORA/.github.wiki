@@ -47,3 +47,4 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 
 ### 11/09/2023
 - Configurando la app para iniciar pruebas reales con los vendedores el dia 13/09/2023 
+- Se realiza el registro y edicion de almacenes, y listado de productos por almacen.
