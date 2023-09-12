@@ -46,5 +46,9 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 [Video de la reunion](https://youtu.be/R-LkfANzn74?si=GGjd4lyzZQG9RSkQ)
 
 ### 11/09/2023
-- Configurando la app para iniciar pruebas reales con los vendedores el dia 13/09/2023 
-- Se realiza el registro y edicion de almacenes, y listado de productos por almacen.
+- ✅ Configurando la app para iniciar pruebas reales con los vendedores el dia 13/09/2023 
+- ✅ Se realiza el registro y edicion de almacenes, y listado de productos por almacen.
+- ✅ Se realiza el listado de pedidos (tbbg) por conductor, al dar click al pedido lo lleva a todas las ventas que lleva el pedido.
+- ✅ Al dar click en la venta lo lleva al detalle de la venta.
+- ✅ Se realizo el pedido para clientes sin ubicacion.
+- Se inicio el analisis para el almacenamiento de datos sin internet.
