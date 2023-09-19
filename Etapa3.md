@@ -52,3 +52,13 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 - ✅ Al dar click en la venta lo lleva al detalle de la venta.
 - ✅ Se realizo el pedido para clientes sin ubicacion.
 - Se inicio el analisis para el almacenamiento de datos sin internet.
+
+### 14/09/2023
+- Se inició la descarga de la App. para los tester. 
+- Por wathsapp se solicitaron las cuentas de usuario y se explicó como descargar la app.
+
+![Screenshot from 2023-09-18 21-42-40](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/c89a2491-1a02-464d-868b-eaaeac7d45a2)
+![Screenshot from 2023-09-18 21-42-37](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/6d58bf02-0f62-4a44-b47f-50095b412889)
+![Screenshot from 2023-09-18 21-42-29](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/c864041b-b8b5-4a6d-a004-db89d162bca4)
+![Screenshot from 2023-09-18 21-41-58](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/df365724-a9bb-4617-b235-3e099bb1f100)
+![Screenshot from 2023-09-18 21-41-49](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/ffd42576-98ab-4930-b80d-043aa1fb4318)
