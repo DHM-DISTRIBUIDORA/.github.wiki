@@ -65,9 +65,11 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 
 - Los usuarios tester son:
 
-- wparada63@gmail.com 
-- yesin.balderrama.ybh.02@gmail.com
-- joselft1508@gmail.com
+- ☣️ wparada63@gmail.com 
+- ☣️ yesin.balderrama.ybh.02@gmail.com
+- ☣️ joselft1508@gmail.com
+
+- Esperando validacion de los tester. (Nos confirman al grupo cuando esten descargados.)
 
 
 
