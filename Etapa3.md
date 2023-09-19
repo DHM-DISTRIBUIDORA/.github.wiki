@@ -79,3 +79,4 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 
 - ☣️ Apple Store
 
+- ✅ Configurando notificaciones
