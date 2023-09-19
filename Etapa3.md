@@ -79,4 +79,9 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 
 - ☣️ Apple Store
 
-- ✅ Configurando notificaciones
+- ✅ Configurando notificaciones (Notificar a todos cuando se realiza un pedido) esto cambiara mas adelante.
+- Captura de primer notificacion (Android)
+![71eeccd8-4de4-451e-b132-fb7f960c1de9](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/933ee73d-2047-433d-8d56-c1596dded5ec)
+
+- Captura de primer notificacion (Ios)
+
