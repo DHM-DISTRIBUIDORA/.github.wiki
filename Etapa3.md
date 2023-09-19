@@ -75,6 +75,7 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 ### 18/09/2023
 - Ultimando detalles de transportistas.
 - Subiendo la app a las Stores. (Producción)
-- ✅ Play Store 
+- ✅ Play Store https://play.google.com/store/apps/details?id=com.distribuidora_dhm_app
+
 - ☣️ Apple Store
 
