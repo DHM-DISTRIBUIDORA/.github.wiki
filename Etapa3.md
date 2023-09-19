@@ -63,6 +63,11 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 ![Screenshot from 2023-09-18 21-42-37](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/6d58bf02-0f62-4a44-b47f-50095b412889)
 ![Screenshot from 2023-09-18 21-42-40](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/c89a2491-1a02-464d-868b-eaaeac7d45a2)
 
+- Los usuarios tester son:
+
+-- wparada63@gmail.com 
+-- yesin.balderrama.ybh.02@gmail.com
+-- joselft1508@gmail.com
 
 
 
