@@ -72,4 +72,9 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 - Esperando validacion de los tester. (Nos confirman al grupo cuando esten descargados.)
 
 
+### 18/09/2023
+- Ultimando detalles de transportistas.
+- Subiendo la app a las Stores. (Producción)
+- ✅ Play Store 
+- ☣️ Appple Store
 
