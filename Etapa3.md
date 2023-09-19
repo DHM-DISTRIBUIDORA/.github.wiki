@@ -85,3 +85,4 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 
 - Captura de primer notificacion (Ios)
 
+![WhatsApp Image 2023-09-19 at 12 21 41 AM](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/db3f9fc1-60cd-452d-9ffa-eea6bda577ff)
