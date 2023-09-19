@@ -76,5 +76,5 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 - Ultimando detalles de transportistas.
 - Subiendo la app a las Stores. (Producción)
 - ✅ Play Store 
-- ☣️ Appple Store
+- ☣️ Apple Store
 
