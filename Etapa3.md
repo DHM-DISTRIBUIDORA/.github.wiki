@@ -87,3 +87,11 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 
 ![WhatsApp Image 2023-09-19 at 12 22 10 AM](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/bdbb0415-6d4f-46ab-8cc9-49f87b390587)
 
+# 19/09/2023 Reunion Zoom
+- ✅ Se descargaron la app de Play Store
+- ✅ Se homologó los usuarios correspondientes.
+- ✅ Se explicó el funcionamiento.
+- ✅ Se reslvieron dudas.
+- ✅ se solicitaron los siguientes puntos importantes.
+
+
