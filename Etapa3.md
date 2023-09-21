@@ -77,7 +77,7 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 - Subiendo la app a las Stores. (Producción)
 - ✅ Play Store https://play.google.com/store/apps/details?id=com.distribuidora_dhm_app
 
-- ☣️ Apple Store
+- ✅ Apple Store 
 
 - ✅ Configurando notificaciones (Notificar a todos cuando se realiza un pedido) esto cambiara mas adelante.
 - Captura de primer notificacion (Android)
