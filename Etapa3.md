@@ -94,4 +94,4 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 - ✅ Se reslvieron dudas.
 - ✅ se solicitaron los siguientes puntos importantes.
 
-
+- [Video de la reunion con ricky](https://youtu.be/2K6GC-JKw6c)
