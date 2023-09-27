@@ -96,5 +96,6 @@ Realizar pedidos desde la app servisofts. | ✅ OK
 
 - [Video de la reunion con ricky](https://youtu.be/2K6GC-JKw6c)
 
-- 
-
+# 27/09/2023 Resolviendo ultimos detalles
+- ✅ Se Realiza vista de ubicacion del transportista desde la app del cliente.
+- ✅ Se Realiza pedidos en estado delivery.
