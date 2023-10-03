@@ -19,13 +19,15 @@ Agregue aquí sus observaciones para mejorar el uso de la app.
 
 - ⚠️ No sirve el editar pedido
  
->✅ Al realizar un pedido no aparece en el listado de mis pedidos
->Los pedidos pendientes de aprobación en adminsis saldrán en el listado de pedidos pero cuando lo aprueben se moveran a ventas. Si quiere ver el historico de ventas mueva las fechas.
+> ✅ Al realizar un pedido no aparece en el listado de mis pedidos
+>
+> Los pedidos pendientes de aprobación en adminsis saldrán en el listado de pedidos pero cuando lo aprueben se moveran a ventas. Si quiere ver el historico de ventas mueva las fechas.
 
 
 - ⚠️ En los mapas no aparece el punto donde estoy parado.
 
-- ✅ cuando doy en la cámara no se abre
+> ✅ cuando doy en la cámara no se abre
+>
 > Saque la foto, luego ingresa a galeria y la sube.
 
 ### Versión 1.0.13 📱
