@@ -2,16 +2,16 @@ pruebas 1.0
 
 - José Luis:
 
-✅ Versión 1.0.12
+- ✅ Versión 1.0.12
 
-✅ Pedido exitoso 'Bismar Rosales' 28/09/2023
+- ✅ Pedido exitoso 'Bismar Rosales' 28/09/2023
 
 
 - Yesin:
 
-✅ Versión 1.0.12
+- ✅ Versión 1.0.12
 
-✅ Pedido exitoso 'Fransisca' 28/09/2023
+- ✅ Pedido exitoso 'Fransisca' 28/09/2023
 
 
 - Raul:
