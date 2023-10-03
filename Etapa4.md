@@ -1,24 +1,17 @@
+![logo 1](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/5a64bff1-5c8e-4d50-8ad8-de38b5d9897d)
+
+
+## 29/09/2023
+
 pruebas 1.0
 
 - José Luis:
 
-- ✅ Versión 1.0.12
-
-- ✅ Pedido exitoso 'Bismar Rosales' 28/09/2023
-
-
-- Yesin:
-
-- ✅ Versión 1.0.12
-
-- ✅ Pedido exitoso 'Fransisca' 28/09/2023
-
-
-- Raul:
-
-- ✅ Versión 1.0.12
-
-- ✅ Pedido exitoso 'Panadería vikinger ' 28/09/2023
+|Estado|Vendedor  |Version |Prueba
+-------|----------|--------|------
+|✅    |Jose Luis | 1.0.12 |Bismar Rosales
+|✅    |Yesin     | 1.0.12 |Fransisca
+|✅    |Raul      | 1.0.12 |Panadería vikinger
 
 
 
