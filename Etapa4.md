@@ -13,7 +13,7 @@ pruebas 1.0
 |✅    |Raul      | 1.0.12 |Panadería vikinger
 
 
-
+## 01/10/2023
 Observaciones
 Agregue aquí sus observaciones para mejorar el uso de la app.
 
@@ -30,6 +30,8 @@ Agregue aquí sus observaciones para mejorar el uso de la app.
 >
 > ``Saque la foto, luego ingresa a galeria y la sube.``
 
+
+## 02/10/2023
 ### Versión 1.0.13 📱
 
 - Se agregó mi punto de ubicación en el mapa.
