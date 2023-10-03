@@ -28,7 +28,7 @@ Agregue aquí sus observaciones para mejorar el uso de la app.
 - ✅ cuando doy en la cámara no se abre
 * Saque la foto, luego ingresa a galeria y la sube.
 
-### Versión 1.0.13
+### Versión 1.0.13 📱
 
 - Se agregó mi punto de ubicación en el mapa.
 - Se agregó un como llegar en el perfil del cliente que te lleva a Google maps y te abre el mapa para que te indique por donde ir.
