@@ -5,7 +5,6 @@
 
 pruebas 1.0
 
-- José Luis:
 
 |Estado|Vendedor  |Version |Prueba
 -------|----------|--------|------
