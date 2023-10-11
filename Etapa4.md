@@ -37,3 +37,9 @@ Agregue aquí sus observaciones para mejorar el uso de la app.
 - Se agregó mi punto de ubicación en el mapa.
 - Se agregó un como llegar en el perfil del cliente que te lleva a Google maps y te abre el mapa para que te indique por donde ir.
 - Se agregó un buscador en el mapa de los clientes.
+
+## 10/10/2023
+### Versión 1.0.15 📱
+- ✅ Se finaliza el offline de la app
+- ✅ Se realizaron varias pruebas con los vendedores.
+- ⚠️ Se esta resolviendo el ingreso offline de los administradores y transportistas
