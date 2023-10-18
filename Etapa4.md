@@ -43,3 +43,11 @@ Agregue aquí sus observaciones para mejorar el uso de la app.
 - ✅ Se finaliza el offline de la app
 - ✅ Se realizaron varias pruebas con los vendedores.
 - ⚠️ Se esta resolviendo el ingreso offline de los administradores y transportistas
+
+## 18/10/2023
+### Versión 1.0.20 📱
+- ✅ Se finaliza el sincronizador de la app, para sincronizar los eventos offline.
+- ✅ Se subsanaron problemas que se colgaba la app al ingresar a los pedidos.
+- ✅ Se subsanaron problemas de que se reptian productos en la nota de entrega.
+- ? Poder ver mis pedidos despues de que se vendan.
+- ✅ Se resolvio el problema en la velocidad de carga de la app.
