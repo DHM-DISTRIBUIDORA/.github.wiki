@@ -5,6 +5,10 @@
 
 Bienvenido a la app para el manejo del sistema admisis.
 
+[Play store](https://play.google.com/store/apps/details?id=com.distribuidora_dhm_app)
+[App store](https://apps.apple.com/ph/app/dhm-distribuidora/id6451025877)
+
+
 Esta app maneja diferentes roles y permisos por lo cual nos enfocaremos en el procedimiento de cada rol para que sea mas entendible.
 
 Iniciamos.
