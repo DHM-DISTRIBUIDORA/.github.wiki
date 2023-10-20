@@ -32,3 +32,12 @@ Al ingresar a la App la primer ventana es el listado de todos los productos que 
 En este pantalla es posible seleccionar y buscar productos para agregarlos al carrito de compras.
 
 
+## Alternativas del uso de la app
+
+### Esta app se puede utilizar de diferentes maneras segun los roles asignados.
+### Es por esto que dividiremos este manual en 4 Roles principales.
+
+- Cliente
+- Vendedor
+- Transportista
+- Administrador
