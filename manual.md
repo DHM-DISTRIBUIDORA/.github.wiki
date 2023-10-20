@@ -25,7 +25,8 @@ No esperes más y descubre todo lo que la app de DHM Distribuidora tiene para of
 
 ## Primera pantalla
 
-![image](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/43778b23-e459-4202-8e38-ea1ddd4e1e19)
+![Screenshot from 2023-10-19 23-11-31](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/934030f6-178b-4040-b5e4-e624c401086b)
+
 
 Al ingresar a la App la primer ventana es el listado de todos los productos que ofrecemos.
 En este pantalla es posible seleccionar y buscar productos para agregarlos al carrito de compras.
