@@ -34,7 +34,8 @@ En este pantalla es posible seleccionar y buscar productos para agregarlos al ca
 
 ## Alternativas del uso de la app
 
-### Esta app se puede utilizar de diferentes maneras segun los roles asignados.
+Esta app se puede utilizar de diferentes maneras segun los roles asignados.
+
 ### Es por esto que dividiremos este manual en 4 Roles principales.
 
 - Cliente
