@@ -51,3 +51,19 @@ Agregue aquí sus observaciones para mejorar el uso de la app.
 - ✅ Se subsanaron problemas de que se reptian productos en la nota de entrega.
 - ? Poder ver mis pedidos despues de que se vendan.
 - ✅ Se resolvio el problema en la velocidad de carga de la app.
+
+## 19/10/2023
+### Versión 1.0.21 📱
+- ✅ Se realizaron pruebas exitosamente.
+- ✅ Se dio el visto bueno de la velocidad de la app y del funcionamiento offline.
+- ✅ Se realizaros dos observaciones y un reporte.
+
+#### Observaciones ⚠️
+- Las notas estan apareciendo sin dirección.
+- Los pedidos no estan llegando ordenados al ADMISIS
+
+#### Reporte ⚠️
+- Reporte de venta por categoría.
+
+![WhatsApp Image 2023-10-19 at 4 20 52 PM](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/c1a468e2-bf41-4f20-9fc3-76779e769acf)
+
