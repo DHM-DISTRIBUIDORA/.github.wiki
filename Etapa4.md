@@ -67,3 +67,5 @@ Agregue aquí sus observaciones para mejorar el uso de la app.
 
 ![WhatsApp Image 2023-10-19 at 4 20 52 PM](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/c1a468e2-bf41-4f20-9fc3-76779e769acf)
 
+
+#### ⚠️⚠️⚠️⚠️ Ya que todo en cuanto a software y estructura esta finalizado y los vendedores iniciando sus ultimas pruebas, es necesaria una reunion con bismark para que nos explique como quiere la interfaz de los transportistas.
