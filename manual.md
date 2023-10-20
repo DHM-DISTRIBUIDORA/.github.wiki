@@ -22,3 +22,12 @@ No esperes más y descubre todo lo que la app de DHM Distribuidora tiene para of
 - [Play store](https://play.google.com/store/apps/details?id=com.distribuidora_dhm_app)
 - [App store](https://apps.apple.com/ph/app/dhm-distribuidora/id6451025877)
 
+
+## Primera pantalla
+
+![image](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/43778b23-e459-4202-8e38-ea1ddd4e1e19)
+
+Al ingresar a la App la primer ventana es el listado de todos los productos que ofrecemos.
+En este pantalla es posible seleccionar y buscar productos para agregarlos al carrito de compras.
+
+
