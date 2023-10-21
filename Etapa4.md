@@ -69,3 +69,10 @@ Agregue aquí sus observaciones para mejorar el uso de la app.
 
 
 #### ⚠️⚠️⚠️⚠️ Ya que todo en cuanto a software y estructura esta finalizado y los vendedores iniciando sus ultimas pruebas, es necesaria una reunion con bismark para que nos explique como quiere la interfaz de los transportistas.
+
+## 20/10/2023
+### Versión 1.0.22 📱
+- ✅ Se reparó el bug de que las notas salian sin direccion
+- ✅ Se acomodo el orden de llegada de los pedidos
+- ✅ Se Realizo el reporte de ventas por categoria
+
