@@ -6,9 +6,8 @@
 ## ¡Bienvenido a DHM Distribuidora App!
 
 
-Nos complace presentarte la herramienta que revolucionará tu experiencia de compra y distribución. Sabemos lo valioso que es tu tiempo y cómo cada detalle importa en tu negocio. Por eso, hemos creado una aplicación diseñada especialmente para ti.
+### ¡Saludos, estimado vendedor!
 
-Con DHM Distribuidora App, no solo podrás realizar tus pedidos de forma rápida y sencilla, sino que también podrás hacer seguimiento en tiempo real gracias a nuestra función de geolocalización. Y eso no es todo, ¡nuestra plataforma está diseñada para funcionar incluso sin conexión a internet!
+Te presentamos la herramienta que se convertirá en tu aliada perfecta en el campo: DHM Distribuidora App. Entendemos los retos diarios que enfrentas: desde la captación de nuevos clientes hasta el seguimiento preciso de tus ventas y entregas. Por eso, hemos diseñado una aplicación pensando en cada uno de tus desafíos.
 
-Únete a la revolución digital con DHM Distribuidora App y lleva tu negocio al siguiente nivel. Estamos aquí para apoyarte en cada paso.
 
