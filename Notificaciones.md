@@ -79,19 +79,25 @@ EXEC spSendJSONNotification
 
 ### Al registrar tbven
 ```SQL
-create TRIGGER trgAfterInsertOnDm_cabfac
+DROP TRIGGER trgAfterInsertOnDm_cabfac
 ON tbven
 AFTER INSERT
 AS
 BEGIN
-    -- Variables para los datos JSON
     DECLARE @data NVARCHAR(MAX);
     DECLARE @tags NVARCHAR(MAX);
+    DECLARE @vcli VARCHAR(255); -- Ajusta la longitud si es necesario
+    DECLARE @idcli INT;
 
+    -- Obtenemos los valores de la fila insertada
     SELECT
-        @data = N'{"descripcion":"Compra aprobate '+vcli+'","observacion":"Registro de compra aprobada."}',
-        @tags = N'{"idcli":"' + idcli + '"}'
+        @vcli = vcli,
+        @idcli = idcli
     FROM inserted;
+
+    -- Convertimos el valor entero idcli a NVARCHAR para la concatenación
+    SET @data = N'{"descripcion":"Compra aprobada '+@vcli+'","observacion":"Registro de compra aprobada."}';
+    SET @tags = N'{"idcli":"' + CAST(@idcli AS NVARCHAR(10)) + '"}'; -- Convierte idcli a NVARCHAR para JSON
 
     -- Verificamos si hay datos para enviar
     IF @data IS NOT NULL AND @tags IS NOT NULL
@@ -99,5 +105,6 @@ BEGIN
         -- Ejecutamos el procedimiento almacenado
         EXEC spSendJSONNotification @data, @tags;
     END
-END
+END;
+
 ```
