@@ -99,24 +99,29 @@ EXEC spSendJSONNotification
 
 ### Al registrar tbven
 ```SQL
-DROP TRIGGER trgAfterInsertOnDm_cabfac
+CREATE TRIGGER trgAfterInsertOnDm_cabfac
 ON tbven
 AFTER INSERT
 AS
 BEGIN
+    DECLARE @vdoc NVARCHAR(MAX);
     DECLARE @data NVARCHAR(MAX);
     DECLARE @tags NVARCHAR(MAX);
     DECLARE @vcli VARCHAR(255); -- Ajusta la longitud si es necesario
+    DECLARE @clinom VARCHAR(255); -- Ajusta la longitud si es necesario
     DECLARE @idcli INT;
 
     -- Obtenemos los valores de la fila insertada
     SELECT
-        @vcli = vcli,
-        @idcli = idcli
-    FROM inserted;
+	@clinom = tbcli.clinom
+        @vcli = inserted.vcli,
+	@vdoc = inserted.vdoc,
+        @idcli = inserted.idcli
+    FROM inserted, tbcli
+	where tbcli.idcli = inserted.idcli;
 
     -- Convertimos el valor entero idcli a NVARCHAR para la concatenación
-    SET @data = N'{"descripcion":"Compra aprobada '+@vcli+'","observacion":"Registro de compra aprobada."}';
+    SET @data = N'{"descripcion":"Compra aprobada para '+@clinom+'.","observacion":"Registro su compra # '+@vdoc+' ."}';
     SET @tags = N'{"idcli":"' + CAST(@idcli AS NVARCHAR(10)) + '"}'; -- Convierte idcli a NVARCHAR para JSON
 
     -- Verificamos si hay datos para enviar
@@ -126,5 +131,4 @@ BEGIN
         EXEC spSendJSONNotification @data, @tags;
     END
 END;
-
 ```
