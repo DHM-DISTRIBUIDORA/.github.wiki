@@ -1,5 +1,25 @@
 # Notificaciones
 
+## Notificaciones curl
+
+Para realizar notificaciones por medio de bash usa 
+```bash
+curl --header "Content-Type: application/json" --data '{
+    service:"notification",
+    component:"notification",
+    type:"send",
+    data:{
+        descripcion:"asdasd",
+        observacion:"aafertg"
+    },
+    tags:{
+        key_usuario:""
+    }
+
+}' --request POST https:/dhm.servisofts.com/images/api > .resp
+
+```
+
 ## Notificaciones sql-Server
 
 
