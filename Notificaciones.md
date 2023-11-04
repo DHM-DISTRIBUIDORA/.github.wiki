@@ -79,7 +79,7 @@ EXEC spSendJSONNotification
 
 ### Al registrar tbven
 ```SQL
-CREATE or replace TRIGGER trgAfterInsertOnDm_cabfac
+create TRIGGER trgAfterInsertOnDm_cabfac
 ON tbven
 AFTER INSERT
 AS
@@ -89,7 +89,7 @@ BEGIN
     DECLARE @tags NVARCHAR(MAX);
 
     SELECT
-        @data = N'{"descripcion":"' + vnit+ " --> "+ "vcli" + '","observacion":"Registro de compra aprobada."}',
+        @data = N'{"descripcion":"Compra aprobate '+vcli+'","observacion":"Registro de compra aprobada."}',
         @tags = N'{"idcli":"' + idcli + '"}'
     FROM inserted;
 
