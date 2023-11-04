@@ -18,7 +18,6 @@ RECONFIGURE;
 Creamos procedimiento almacenado para realizar peticiones post al server de dhm
 ```SQL
 CREATE PROCEDURE spSendJSONNotification
-    @url VARCHAR(MAX),
     @jsonInput NVARCHAR(MAX)
 AS
 BEGIN
@@ -32,7 +31,7 @@ BEGIN
     EXEC sp_OACreate 'MSXML2.XMLHTTP', @Object OUT;
 
     -- Establecemos la petición como POST, la URL y la asincronía en 'false'
-    EXEC sp_OAMethod @Object, 'open', NULL, 'POST', @url, 'false';
+    EXEC sp_OAMethod @Object, 'open', NULL, 'POST', 'https://dhm.servisofts.com/images/api', 'false';
 
     -- Establecemos el tipo de contenido a 'application/json'
     EXEC sp_OAMethod @Object, 'setRequestHeader', NULL, 'Content-Type', 'application/json';
