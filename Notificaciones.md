@@ -74,3 +74,30 @@ EXEC spSendJSONNotification
     @data = N'{"descripcion":"Notificacion desde sqlserver","observacion":"Primer notificacion desde sqlserver"}',
     @tags = N'{"key_usuario":"7929777a-8cea-4c34-aec8-a22bb7439fac"}';
 ```
+
+## Triguers
+
+### Al registrar tbven
+```SQL
+CREATE or replace TRIGGER trgAfterInsertOnDm_cabfac
+ON tbven
+AFTER INSERT
+AS
+BEGIN
+    -- Variables para los datos JSON
+    DECLARE @data NVARCHAR(MAX);
+    DECLARE @tags NVARCHAR(MAX);
+
+    SELECT
+        @data = N'{"descripcion":"' + vnit+ " --> "+ "vcli" + '","observacion":"Registro de compra aprobada."}',
+        @tags = N'{"idcli":"' + idcli + '"}'
+    FROM inserted;
+
+    -- Verificamos si hay datos para enviar
+    IF @data IS NOT NULL AND @tags IS NOT NULL
+    BEGIN
+        -- Ejecutamos el procedimiento almacenado
+        EXEC spSendJSONNotification @data, @tags;
+    END
+END
+```
