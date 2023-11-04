@@ -70,7 +70,7 @@ GO
 
 Si quieres utilizar el procedimiento solo ejecuta
 ```SQL
-DECLARE @JSON NVARCHAR(MAX) = N'{service:"notification",component:"notification",type:"send",data:{descripcion:"Notificacion desde sqlserver",observacion:"Primer notificacion desde sqlserver"},tags:{key_usuario:"7929777a-8cea-4c34-aec8-a22bb7439fac"}}';
-
-EXEC spSendJSONNotification @JSON;
+EXEC spSendJSONNotification
+    @data = N'{"descripcion":"Notificacion desde sqlserver","observacion":"Primer notificacion desde sqlserver"}',
+    @tags = N'{"key_usuario":"7929777a-8cea-4c34-aec8-a22bb7439fac"}';
 ```
