@@ -64,7 +64,7 @@ BEGIN
     -- Eliminamos nuestro ID de objeto OLE
     EXEC sp_OADestroy @Object;
 END
-GO
+--GO
 
 ```
 
