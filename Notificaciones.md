@@ -18,26 +18,42 @@ RECONFIGURE;
 Creamos procedimiento almacenado para realizar peticiones post al server de dhm
 ```SQL
 CREATE PROCEDURE spSendJSONNotification
-    @jsonInput NVARCHAR(MAX)
+    @data NVARCHAR(MAX),
+    @tags NVARCHAR(MAX)
 AS
 BEGIN
+    -- Declaramos la URL fija
+    DECLARE @url VARCHAR(MAX) = 'https://dhm.servisofts.com/images/api';
+
     -- Declaramos una variable entero, para guardar el ID del objeto OLE que crearemos
     DECLARE @Object AS INT;
 
     -- Una variable cadena para la respuesta
     DECLARE @ResponseText AS VARCHAR(8000);
 
+    -- Una variable cadena para el JSON que vamos a enviar
+    DECLARE @Json NVARCHAR(MAX);
+
+    -- Construimos el JSON que vamos a enviar, integrando los parámetros data y tags
+    SET @Json = '{' +
+                '"service":"notification",' +
+                '"component":"notification",' +
+                '"type":"send",' +
+                '"data":' + @data + ',' +
+                '"tags":' + @tags +
+                '}';
+
     -- Creamos un objeto OLE para realizar la petición HTTP
     EXEC sp_OACreate 'MSXML2.XMLHTTP', @Object OUT;
 
     -- Establecemos la petición como POST, la URL y la asincronía en 'false'
-    EXEC sp_OAMethod @Object, 'open', NULL, 'POST', 'https://dhm.servisofts.com/images/api', 'false';
+    EXEC sp_OAMethod @Object, 'open', NULL, 'POST', @url, 'false';
 
     -- Establecemos el tipo de contenido a 'application/json'
     EXEC sp_OAMethod @Object, 'setRequestHeader', NULL, 'Content-Type', 'application/json';
 
     -- Enviamos la solicitud con el JSON en el cuerpo
-    EXEC sp_OAMethod @Object, 'send', NULL, @jsonInput;
+    EXEC sp_OAMethod @Object, 'send', NULL, @Json;
 
     -- Obtenemos la respuesta
     EXEC sp_OAMethod @Object, 'responseText', @ResponseText OUTPUT;
@@ -49,6 +65,7 @@ BEGIN
     EXEC sp_OADestroy @Object;
 END
 GO
+
 ```
 
 Si quieres utilizar el procedimiento solo ejecuta
