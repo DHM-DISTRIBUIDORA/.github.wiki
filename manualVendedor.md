@@ -11,7 +11,7 @@
 Te presentamos la herramienta que se convertirá en tu aliada perfecta en el campo: DHM Distribuidora App. Entendemos los retos diarios que enfrentas: desde la captación de nuevos clientes hasta el seguimiento preciso de tus ventas y entregas. Por eso, hemos diseñado una aplicación pensando en cada uno de tus desafíos.
 
 
-# Inicio
+## Inicio
 
 En este punto ya debes tener un usuario Vendedor registrado.
 
@@ -21,10 +21,13 @@ Ingresa a la app y haz login como te mostramos a continuacion:
 ![Peek 2023-11-08 22-54](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/030f6d0b-6956-4fb6-8e3e-b0770b31de2f)
 
 
-# Activa tu localizacion
+## Activa tu localizacion
 
 ### Análisis del Mercado y Tendencias de Consumo:
 La geolocalización recoge datos valiosos que te ayudan a comprender mejor el mercado y las tendencias de consumo. Esto te permitirá adaptar tu oferta de productos de acuerdo con las preferencias locales y aumentar la eficacia de tu estrategia comercial.
 
 ![Peek 2023-11-08 22-58](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/b0a9295c-f4f6-4d04-8df1-85a0cfe1f074)
+
+## Storage
+La sincronización de datos asegura que la información que aparece en la plataforma esté actualizada. Esto significa que tu inventario, precios, y cualquier cambio en los productos o servicios que ofreces se refleje en tiempo real para tus clientes. La exactitud de esta información es clave para evitar confusiones o malentendidos con los compradores.
 
