@@ -23,7 +23,8 @@ Ingresa a la app y haz login como te mostramos a continuacion:
 
 # Activa tu localizacion
 
-Es necesario que actives tu geolocalización para ayudarnos a tener un mejor control de tus pedidos.
+### Análisis del Mercado y Tendencias de Consumo:
+La geolocalización recoge datos valiosos que te ayudan a comprender mejor el mercado y las tendencias de consumo. Esto te permitirá adaptar tu oferta de productos de acuerdo con las preferencias locales y aumentar la eficacia de tu estrategia comercial.
 
 ![Peek 2023-11-08 22-58](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/b0a9295c-f4f6-4d04-8df1-85a0cfe1f074)
 
