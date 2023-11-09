@@ -19,3 +19,7 @@ Ingresa a la app y haz login como te mostramos a continuacion:
 
 
 ![Peek 2023-11-08 22-54](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/030f6d0b-6956-4fb6-8e3e-b0770b31de2f)
+
+
+# Activa tu localizacion
+
