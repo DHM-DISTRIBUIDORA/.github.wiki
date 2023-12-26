@@ -44,3 +44,16 @@ En la era digital actual, la eficiencia y la automatización son claves para man
 Esta propuesta representa una inversión estratégica en la eficiencia y la modernización de los procesos empresariales de DHM. Con nuestra solución, DHM estará equipada no solo para enfrentar los desafíos actuales sino también para adaptarse y prosperar en el futuro dinámico del comercio.
 
 **¡Estamos comprometidos en llevar a DHM hacia una era de transformación digital con nuestra solución innovadora!**
+
+
+|Descripcion|Tiempo|Costo|
+|---------|---------|---------|
+|Migrador de pedidos| 5 dias despues del pago inicial|$us 500|
+
+** 50 % al iniciar y 50% al entregar el producto**
+
+|Descripcion|Fecha|Monto|
+|---------|---------|---------|
+|Pago inicial| Al cerrar al trato| $250
+|Pago final| Al entregar el producto| $250
+
