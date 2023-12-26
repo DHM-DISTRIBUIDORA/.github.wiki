@@ -48,12 +48,12 @@ Esta propuesta representa una inversión estratégica en la eficiencia y la mode
 
 |Descripcion|Tiempo|Costo|
 |---------|---------|---------|
-|Migrador de pedidos| 5 dias despues del pago inicial|$us 500|
+|Migrador de pedidos| 5 dias despues del pago inicial|$us 550|
 
 **50 % al iniciar y 50% al entregar el producto**
 
 |Descripcion|Fecha|Monto|
 |---------|---------|---------|
 |Pago inicial| Al cerrar al trato| $250
-|Pago final| Al entregar el producto| $250
+|Pago final| Al entregar el producto| $300
 
