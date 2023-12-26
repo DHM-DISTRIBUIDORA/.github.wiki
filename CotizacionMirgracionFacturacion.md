@@ -54,6 +54,7 @@ Esta propuesta representa una inversión estratégica en la eficiencia y la mode
 
 |Descripcion|Fecha|Monto|
 |---------|---------|---------|
-|Pago inicial| Al cerrar al trato| $250
-|Pago final| Al entregar el producto| $300
+|Pago inicial| Al cerrar al trato| $275
+|Pago final| Al entregar el producto| $275
 
+4
