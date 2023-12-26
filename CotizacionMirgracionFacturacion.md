@@ -50,7 +50,7 @@ Esta propuesta representa una inversión estratégica en la eficiencia y la mode
 |---------|---------|---------|
 |Migrador de pedidos| 5 dias despues del pago inicial|$us 500|
 
-** 50 % al iniciar y 50% al entregar el producto**
+**50 % al iniciar y 50% al entregar el producto**
 
 |Descripcion|Fecha|Monto|
 |---------|---------|---------|
