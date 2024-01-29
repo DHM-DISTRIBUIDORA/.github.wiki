@@ -27,8 +27,9 @@ Ingresa a la app y haz login como te mostramos a continuacion:
 La geolocalización recoge datos valiosos que te ayudan a comprender mejor el mercado y las tendencias de consumo. Esto te permitirá adaptar tu oferta de productos de acuerdo con las preferencias locales y aumentar la eficacia de tu estrategia comercial.
 
 ![Peek 2023-11-08 22-58](https://github.com/DHM-DISTRIBUIDORA/.github/assets/7370358/b0a9295c-f4f6-4d04-8df1-85a0cfe1f074)
+![Screenshot_4](https://github.com/DHM-DISTRIBUIDORA/.github/assets/17733377/585137e6-653b-4cb5-9d59-389fd0e3d961)
 
-![autorizar ubicacion](https://mega.nz/file/Fjg31YjT#y6QfF277FUiiC1kupevZbwEmoGKNFbc_WaqY6RxdNVo)
+
 
 ## Storage
 La sincronización de datos asegura que la información que aparece en la plataforma esté actualizada. Esto significa que tu inventario, precios, y cualquier cambio en los productos o servicios que ofreces se refleje en tiempo real para tus clientes. La exactitud de esta información es clave para evitar confusiones o malentendidos con los compradores.
