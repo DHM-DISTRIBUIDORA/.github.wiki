@@ -15,3 +15,9 @@
 
 
 * El reporte de pedidos por proveedor que se pueda crear un filtro por vendedor.
+
+
+* Reporte igual a pedidos por vendedor pero que muestre convinado con los pedidos entonces se duplican los datos del vendedor y podemos analizar en excel.
+
+
+* Manejar el importe total en todos los reportes.
