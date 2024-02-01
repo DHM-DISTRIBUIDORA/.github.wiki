@@ -12,3 +12,6 @@
 
 
 * Mover el icono de mapa de conductores que esta dentro de mapa, a la ventana de reportes.
+
+
+* El reporte de pedidos por proveedor que se pueda crear un filtro por vendedor.
