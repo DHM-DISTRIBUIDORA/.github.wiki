@@ -9,3 +9,6 @@
 
 * En Apple fue rechazada por problema en el info.plist, reparar y subir.
 ![Screen Shot 2024-02-01 at 15 28 47](https://github.com/DHM-DISTRIBUIDORA/.github/assets/35882906/0b922f11-b627-41ef-8907-0c3aa088b866)
+
+
+* Mover el icono de mapa de conductores que esta dentro de mapa, a la ventana de reportes.
