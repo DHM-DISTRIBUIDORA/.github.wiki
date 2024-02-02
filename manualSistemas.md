@@ -14,7 +14,7 @@ cd c:/Program Files/servisofts/DHM-BUILD/
 
 ### Para encender
 ```bash
-docker-compose up
+docker-compose up -d
 ```
 
 ### Para apagar
