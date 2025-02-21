@@ -2,13 +2,10 @@
 
 ![image](https://github.com/user-attachments/assets/d3a469dd-f888-4212-977a-117cd8dd3bd9)
 
+
+
 ![image](https://github.com/user-attachments/assets/e239d77e-f600-465a-8b02-79dff8f50be8)
 
-
-###  Tareas pendientes de analisis
-
-
-# Cotización Proyecto DHM DISTRIBUIDORA
 
 ## Cotización Febrero 2025
 
@@ -22,7 +19,7 @@
 - Ajuste en la visualización de nombres largos en el mapa.
 - Corrección de bug al ingresar al perfil de algunos transportistas.
 
-**Costo estimado:** 2,500 Bs.
+**Costo estimado:** 2,500 Bs. 💰💰
 
 ### Etapa 2 - **Gestión y Reportes para Transportistas y Vendedores**
 ⚠️ **Estado:** Pendiente de análisis
@@ -35,7 +32,7 @@
 - Ajuste en el estado de pedido del cliente, permitiendo ver y revertir pedidos solo con conexión a internet.
 - Corrección en el scroll del transportista para reflejar correctamente los montos recaudados.
 
-**Costo estimado:** **Pendiente de análisis**
+**Costo estimado:** 💰💰 **Pendiente de análisis**
 
 ### Etapa 3 - **Nuevas Funcionalidades y Expansión del Sistema**
 ⚠️ **Estado:** Pendiente de análisis
@@ -45,7 +42,7 @@
 - Integración con un mapa interactivo con coordenadas UVU en la aplicación.
 - Implementación de pasarela de pagos con Banco Ganadero.
 
-**Costo estimado:** **Pendiente de análisis**
+**Costo estimado:** 💰💰 **Pendiente de análisis**
 
 ### Etapa **In Progress** - **Tareas en Desarrollo**
 **Estado:** En progreso
