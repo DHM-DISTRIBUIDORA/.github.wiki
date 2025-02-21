@@ -5,11 +5,7 @@
 ![image](https://github.com/user-attachments/assets/e239d77e-f600-465a-8b02-79dff8f50be8)
 
 
-### ☢️ Busgs
-
-
-
-### ⚠️ Tareas pendientes de analisis
+###  Tareas pendientes de analisis
 
 
 # Cotización Proyecto DHM DISTRIBUIDORA
@@ -17,7 +13,6 @@
 ## Cotización Febrero 2025
 
 ### Etapa 1 - **Correcciones y Mejoras en la Visualización del Mapa**
-**Estado:** Pendiente de análisis
 
 #### Descripción:
 - Ajuste para que la foto del cliente solo aparezca en su perfil y no en el mapa.
@@ -30,7 +25,7 @@
 **Costo estimado:** 2,500 Bs.
 
 ### Etapa 2 - **Gestión y Reportes para Transportistas y Vendedores**
-**Estado:** Pendiente de análisis
+⚠️ **Estado:** Pendiente de análisis
 
 #### Descripción:
 - Registro de rebotes en transportistas para seguimiento en el sistema.
@@ -43,7 +38,7 @@
 **Costo estimado:** **Pendiente de análisis**
 
 ### Etapa 3 - **Nuevas Funcionalidades y Expansión del Sistema**
-**Estado:** Pendiente de análisis
+⚠️ **Estado:** Pendiente de análisis
 
 #### Descripción:
 - Desarrollo de un módulo para que el cliente pueda realizar compras directamente desde la aplicación.
