@@ -10,6 +10,8 @@
 ## Cotización Febrero 2025
 
 ### Etapa 1 - **Correcciones y Mejoras en la Visualización del Mapa**
+⭕ **Estado:** Pendiente de aprobacion.
+
 
 #### Descripción:
 - Ajuste para que la foto del cliente solo aparezca en su perfil y no en el mapa.
