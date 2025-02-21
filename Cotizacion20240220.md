@@ -7,8 +7,6 @@
 ![image](https://github.com/user-attachments/assets/e239d77e-f600-465a-8b02-79dff8f50be8)
 
 
-## Cotización Febrero 2025
-
 ### Etapa 1 - **Correcciones y Mejoras en la Visualización del Mapa**
 ⭕ **Estado:** Pendiente de aprobacion.
 
