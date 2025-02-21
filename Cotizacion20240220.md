@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/d3a469dd-f888-4212-977a-117cd8dd3bd9)
 
-
+Debido a la complejidad de los distintos requerimientos, los hemos dividido en secciones, cada una con tiempos y costos variables según su nivel de dificultad
 
 ![image](https://github.com/user-attachments/assets/e239d77e-f600-465a-8b02-79dff8f50be8)
 
