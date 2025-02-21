@@ -57,7 +57,7 @@ Las tareas en esta sección están siendo trabajadas activamente. No se han deta
 - Se podrá ajustar la cotización final una vez se complete el análisis detallado de las siguientes etapas.
 
 **Atentamente,**  
-**[Nombre de la empresa o consultor]**  
+**Servisofts Srl.**  
 **Fecha:** Febrero 2025
 
 
